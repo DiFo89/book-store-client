@@ -682,6 +682,14 @@ packages:
     description: flutter
     source: sdk
     version: "0.0.0"
+  source_gen:
+    dependency: transitive
+    description:
+      name: source_gen
+      sha256: "833ea7d15b5be79949d3d6c077da0267a0bd93c16897b36a771395a91e63086e"
+      url: "https://pub.dev"
+    source: hosted
+    version: "4.3.1"
   source_span:
     dependency: transitive
     description:
@@ -738,6 +746,22 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.7.14"
+  theme_extensions_annotation:
+    dependency: "direct main"
+    description:
+      name: theme_extensions_annotation
+      sha256: c88cbfe3418ee58f399dd8dc167d9c3b712c3c517ab8ee17ce303969ff7e0a0c
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.2.0"
+  theme_extensions_generator:
+    dependency: "direct main"
+    description:
+      name: theme_extensions_generator
+      sha256: df9730aae4109dbd21fbc0a1f954c132efd4bdc3719a5cfccf549ea47fc316db
+      url: "https://pub.dev"
+    source: hosted
+    version: "4.0.0"
   typed_data:
     dependency: transitive
     description:
