@@ -11,7 +11,7 @@ SharedPrefsLanguageModel _$SharedPrefsLanguageModelFromJson(
 ) => SharedPrefsLanguageModel(
   name: json['name'] as String,
   languageCode: json['languageCode'] as String,
-  countryCode: json['countryCode'] as String,
+  countryCode: json['countryCode'] as String?,
 );
 
 Map<String, dynamic> _$SharedPrefsLanguageModelToJson(

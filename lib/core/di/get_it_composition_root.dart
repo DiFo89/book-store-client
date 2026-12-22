@@ -1,3 +1,4 @@
+import 'package:book_store_client/core/config/constants/url_store.dart';
 import 'package:book_store_client/core/di/auth_dio_interceptor.dart';
 import 'package:book_store_client/features/authorization/di/authorization_di.dart';
 import 'package:book_store_client/features/language/di/language_di.dart';
@@ -15,7 +16,7 @@ class GetItCompositionRoot {
       sharedPreferences,
       signalsReady: true,
     );
-    _getIt.registerSingleton(Dio());
+    _getIt.registerSingleton(Dio(BaseOptions(baseUrl: UrlStore.baseUrl)));
 
     registerAuthorization(_getIt);
 

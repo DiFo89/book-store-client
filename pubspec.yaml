@@ -27,6 +27,7 @@ dependencies:
   theme_extensions_generator: ^4.0.0
   theme_extensions_annotation: ^1.2.0
   equatable: ^3.0.0
+  async: ^2.13.1
 
 dev_dependencies:
   json_serializable: ^6.15.2
