@@ -28,6 +28,7 @@ dependencies:
   theme_extensions_annotation: ^1.2.0
   equatable: ^3.0.0
   async: ^2.13.1
+  file_picker: ^13.6.3
 
 dev_dependencies:
   json_serializable: ^6.15.2

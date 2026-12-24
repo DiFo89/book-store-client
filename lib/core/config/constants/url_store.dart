@@ -4,4 +4,7 @@ class UrlStore {
   static String login = '/api/auth/login';
   static String registration = '/api/auth/registration';
   static String logout = '/api/auth/logout';
+
+  static String user = '/api/users';
+  static String userAvatar = '/api/users/avatar';
 }
