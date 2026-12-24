@@ -10,9 +10,9 @@ RestUpdateUserRequest _$RestUpdateUserRequestFromJson(
   Map<String, dynamic> json,
 ) => RestUpdateUserRequest(
   firstName: json['firstName'] as String,
-  lastName: json['lastName'] as String,
-  secondName: json['secondName'] as String,
-  email: json['email'] as String,
+  lastName: json['lastName'] as String?,
+  secondName: json['secondName'] as String?,
+  email: json['email'] as String?,
 );
 
 Map<String, dynamic> _$RestUpdateUserRequestToJson(

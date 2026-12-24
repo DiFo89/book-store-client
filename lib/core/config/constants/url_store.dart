@@ -7,4 +7,9 @@ class UrlStore {
 
   static String user = '/api/users';
   static String userAvatar = '/api/users/avatar';
+  static String reviews = 'api/reviews';
+  static String review(int reviewId) => '$reviews/$reviewId';
+  static String reviewsByUser = '$reviews/user';
+  static String reviewsByBook = '$reviews/by-book';
+  static String reviewByBookAndUser = '$reviews/by-book-user';
 }
