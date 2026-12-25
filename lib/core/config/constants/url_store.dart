@@ -12,4 +12,5 @@ class UrlStore {
   static String reviewsByUser = '$reviews/user';
   static String reviewsByBook = '$reviews/by-book';
   static String reviewByBookAndUser = '$reviews/by-book-user';
+  static String books = 'api/books';
 }
