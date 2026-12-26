@@ -15,4 +15,5 @@ class UrlStore {
   static String books = 'api/books';
 
   static String cart = 'api/cart';
+  static String order = 'api/order';
 }
