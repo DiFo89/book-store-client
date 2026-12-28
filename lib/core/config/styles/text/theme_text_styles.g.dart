@@ -16,9 +16,43 @@ mixin _$CustomTextTheme {
       throw _CustomTextThemePrivateConstructorUsedError;
   TextStyle get screenTitle =>
       throw _CustomTextThemePrivateConstructorUsedError;
-
-  CustomTextTheme copyWith({TextStyle? defaultError, TextStyle? screenTitle}) =>
+  TextStyle get textField => throw _CustomTextThemePrivateConstructorUsedError;
+  TextStyle get textFieldError =>
       throw _CustomTextThemePrivateConstructorUsedError;
+  TextStyle get textFieldHint =>
+      throw _CustomTextThemePrivateConstructorUsedError;
+  TextStyle get activePrimaryButton =>
+      throw _CustomTextThemePrivateConstructorUsedError;
+  TextStyle get inactivePrimatyButton =>
+      throw _CustomTextThemePrivateConstructorUsedError;
+  TextStyle get authorizationTitle =>
+      throw _CustomTextThemePrivateConstructorUsedError;
+  TextStyle get authorizationSutitle =>
+      throw _CustomTextThemePrivateConstructorUsedError;
+  TextStyle get registrationText =>
+      throw _CustomTextThemePrivateConstructorUsedError;
+  TextStyle get registrationLinkText =>
+      throw _CustomTextThemePrivateConstructorUsedError;
+  TextStyle get authorizationError =>
+      throw _CustomTextThemePrivateConstructorUsedError;
+  TextStyle get loginRemember =>
+      throw _CustomTextThemePrivateConstructorUsedError;
+
+  CustomTextTheme copyWith({
+    TextStyle? defaultError,
+    TextStyle? screenTitle,
+    TextStyle? textField,
+    TextStyle? textFieldError,
+    TextStyle? textFieldHint,
+    TextStyle? activePrimaryButton,
+    TextStyle? inactivePrimatyButton,
+    TextStyle? authorizationTitle,
+    TextStyle? authorizationSutitle,
+    TextStyle? registrationText,
+    TextStyle? registrationLinkText,
+    TextStyle? authorizationError,
+    TextStyle? loginRemember,
+  }) => throw _CustomTextThemePrivateConstructorUsedError;
 
   CustomTextTheme copyWithDecoration(CustomTextThemeDecoration? decoration) =>
       throw _CustomTextThemePrivateConstructorUsedError;
@@ -27,18 +61,62 @@ mixin _$CustomTextTheme {
 class _CustomTextTheme implements CustomTextTheme {
   final TextStyle defaultError;
   final TextStyle screenTitle;
+  final TextStyle textField;
+  final TextStyle textFieldError;
+  final TextStyle textFieldHint;
+  final TextStyle activePrimaryButton;
+  final TextStyle inactivePrimatyButton;
+  final TextStyle authorizationTitle;
+  final TextStyle authorizationSutitle;
+  final TextStyle registrationText;
+  final TextStyle registrationLinkText;
+  final TextStyle authorizationError;
+  final TextStyle loginRemember;
 
   const _CustomTextTheme({
     required this.defaultError,
     required this.screenTitle,
+    required this.textField,
+    required this.textFieldError,
+    required this.textFieldHint,
+    required this.activePrimaryButton,
+    required this.inactivePrimatyButton,
+    required this.authorizationTitle,
+    required this.authorizationSutitle,
+    required this.registrationText,
+    required this.registrationLinkText,
+    required this.authorizationError,
+    required this.loginRemember,
   });
 
   _CustomTextTheme copyWith({
     TextStyle? defaultError,
     TextStyle? screenTitle,
+    TextStyle? textField,
+    TextStyle? textFieldError,
+    TextStyle? textFieldHint,
+    TextStyle? activePrimaryButton,
+    TextStyle? inactivePrimatyButton,
+    TextStyle? authorizationTitle,
+    TextStyle? authorizationSutitle,
+    TextStyle? registrationText,
+    TextStyle? registrationLinkText,
+    TextStyle? authorizationError,
+    TextStyle? loginRemember,
   }) => _CustomTextTheme(
     defaultError: defaultError ?? this.defaultError,
     screenTitle: screenTitle ?? this.screenTitle,
+    textField: textField ?? this.textField,
+    textFieldError: textFieldError ?? this.textFieldError,
+    textFieldHint: textFieldHint ?? this.textFieldHint,
+    activePrimaryButton: activePrimaryButton ?? this.activePrimaryButton,
+    inactivePrimatyButton: inactivePrimatyButton ?? this.inactivePrimatyButton,
+    authorizationTitle: authorizationTitle ?? this.authorizationTitle,
+    authorizationSutitle: authorizationSutitle ?? this.authorizationSutitle,
+    registrationText: registrationText ?? this.registrationText,
+    registrationLinkText: registrationLinkText ?? this.registrationLinkText,
+    authorizationError: authorizationError ?? this.authorizationError,
+    loginRemember: loginRemember ?? this.loginRemember,
   );
 
   _CustomTextTheme copyWithDecoration(CustomTextThemeDecoration? decoration) =>
@@ -46,6 +124,23 @@ class _CustomTextTheme implements CustomTextTheme {
       ? _CustomTextTheme(
           defaultError: decoration.defaultError ?? defaultError,
           screenTitle: decoration.screenTitle ?? screenTitle,
+          textField: decoration.textField ?? textField,
+          textFieldError: decoration.textFieldError ?? textFieldError,
+          textFieldHint: decoration.textFieldHint ?? textFieldHint,
+          activePrimaryButton:
+              decoration.activePrimaryButton ?? activePrimaryButton,
+          inactivePrimatyButton:
+              decoration.inactivePrimatyButton ?? inactivePrimatyButton,
+          authorizationTitle:
+              decoration.authorizationTitle ?? authorizationTitle,
+          authorizationSutitle:
+              decoration.authorizationSutitle ?? authorizationSutitle,
+          registrationText: decoration.registrationText ?? registrationText,
+          registrationLinkText:
+              decoration.registrationLinkText ?? registrationLinkText,
+          authorizationError:
+              decoration.authorizationError ?? authorizationError,
+          loginRemember: decoration.loginRemember ?? loginRemember,
         )
       : this;
 
@@ -60,6 +155,45 @@ class _CustomTextTheme implements CustomTextTheme {
     return CustomTextTheme(
       defaultError: TextStyle.lerp(a.defaultError, b.defaultError, t)!,
       screenTitle: TextStyle.lerp(a.screenTitle, b.screenTitle, t)!,
+      textField: TextStyle.lerp(a.textField, b.textField, t)!,
+      textFieldError: TextStyle.lerp(a.textFieldError, b.textFieldError, t)!,
+      textFieldHint: TextStyle.lerp(a.textFieldHint, b.textFieldHint, t)!,
+      activePrimaryButton: TextStyle.lerp(
+        a.activePrimaryButton,
+        b.activePrimaryButton,
+        t,
+      )!,
+      inactivePrimatyButton: TextStyle.lerp(
+        a.inactivePrimatyButton,
+        b.inactivePrimatyButton,
+        t,
+      )!,
+      authorizationTitle: TextStyle.lerp(
+        a.authorizationTitle,
+        b.authorizationTitle,
+        t,
+      )!,
+      authorizationSutitle: TextStyle.lerp(
+        a.authorizationSutitle,
+        b.authorizationSutitle,
+        t,
+      )!,
+      registrationText: TextStyle.lerp(
+        a.registrationText,
+        b.registrationText,
+        t,
+      )!,
+      registrationLinkText: TextStyle.lerp(
+        a.registrationLinkText,
+        b.registrationLinkText,
+        t,
+      )!,
+      authorizationError: TextStyle.lerp(
+        a.authorizationError,
+        b.authorizationError,
+        t,
+      )!,
+      loginRemember: TextStyle.lerp(a.loginRemember, b.loginRemember, t)!,
     );
   }
 }
@@ -77,8 +211,33 @@ extension CustomTextThemeLerp on CustomTextTheme {
 class CustomTextThemeDecoration {
   final TextStyle? defaultError;
   final TextStyle? screenTitle;
+  final TextStyle? textField;
+  final TextStyle? textFieldError;
+  final TextStyle? textFieldHint;
+  final TextStyle? activePrimaryButton;
+  final TextStyle? inactivePrimatyButton;
+  final TextStyle? authorizationTitle;
+  final TextStyle? authorizationSutitle;
+  final TextStyle? registrationText;
+  final TextStyle? registrationLinkText;
+  final TextStyle? authorizationError;
+  final TextStyle? loginRemember;
 
-  const CustomTextThemeDecoration({this.defaultError, this.screenTitle});
+  const CustomTextThemeDecoration({
+    this.defaultError,
+    this.screenTitle,
+    this.textField,
+    this.textFieldError,
+    this.textFieldHint,
+    this.activePrimaryButton,
+    this.inactivePrimatyButton,
+    this.authorizationTitle,
+    this.authorizationSutitle,
+    this.registrationText,
+    this.registrationLinkText,
+    this.authorizationError,
+    this.loginRemember,
+  });
 }
 
 extension CustomTextThemeThemeData on ThemeData {

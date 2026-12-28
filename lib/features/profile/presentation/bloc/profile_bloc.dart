@@ -1,4 +1,4 @@
-import 'package:bloc/bloc.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:book_store_client/features/profile/domain/command/update_user_command.dart';
 import 'package:book_store_client/features/profile/domain/use_case/profile_use_case.dart';
 import 'package:book_store_client/features/profile/presentation/bloc/profile_event.dart';

@@ -1,4 +1,4 @@
-import 'package:bloc/bloc.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:book_store_client/features/review/domain/command/book_reviews_command.dart';
 import 'package:book_store_client/features/review/domain/use_case/review_use_case.dart';
 import 'package:book_store_client/features/review/presentation/bloc/book_reviews/book_reviews_event.dart';

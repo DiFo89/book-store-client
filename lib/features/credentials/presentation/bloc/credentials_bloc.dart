@@ -1,8 +1,8 @@
-import 'package:bloc/bloc.dart';
 import 'package:book_store_client/features/credentials/domain/command/credentials_save_command.dart';
 import 'package:book_store_client/features/credentials/domain/model/credentials_model.dart';
 import 'package:book_store_client/features/credentials/domain/use_case/credentials_use_case.dart';
 import 'package:book_store_client/features/credentials/presentation/bloc/credentials_state.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 
 import 'credentials_event.dart';
 

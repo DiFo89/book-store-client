@@ -1,6 +1,85 @@
+import 'package:google_fonts/google_fonts.dart';
 import 'package:material_ui/material_ui.dart';
 
 class DefaultTextStyles {
+  final String _fontFamily = 'Poppins';
+  final Color _thirdColor = const Color.fromARGB(255, 49, 49, 49);
+  final Color _paleColor = const Color.fromARGB(255, 159, 159, 159);
+  final Color _errorColor = const Color.fromARGB(255, 255, 50, 50);
+  final Color _invertColor = Colors.white;
+  final Color _linkColor = Colors.blue;
   TextStyle get screenTitle => TextStyle();
   TextStyle get defaultError => TextStyle();
+
+  TextStyle get textField => GoogleFonts.getFont(
+    _fontFamily,
+    fontSize: 14,
+    fontWeight: FontWeight.w500,
+    color: _thirdColor,
+  );
+  TextStyle get textFieldError => GoogleFonts.getFont(
+    _fontFamily,
+    fontSize: 14,
+    fontWeight: FontWeight.w500,
+    color: _errorColor,
+  );
+  TextStyle get textFieldHint => GoogleFonts.getFont(
+    _fontFamily,
+    fontSize: 14,
+    fontWeight: FontWeight.w500,
+    color: _paleColor,
+  );
+
+  TextStyle get activePrimaryButton => GoogleFonts.getFont(
+    _fontFamily,
+    fontSize: 14,
+    fontWeight: FontWeight.w500,
+    color: _invertColor,
+  );
+  TextStyle get inactivePrimatyButton => GoogleFonts.getFont(
+    _fontFamily,
+    fontSize: 14,
+    fontWeight: FontWeight.w500,
+    color: _paleColor,
+  );
+
+  TextStyle get authorizationTitle => GoogleFonts.getFont(
+    _fontFamily,
+    fontSize: 18,
+    fontWeight: FontWeight.w700,
+    color: _thirdColor,
+  );
+  TextStyle get authorizationSutitle => GoogleFonts.getFont(
+    _fontFamily,
+    fontSize: 14,
+    fontWeight: FontWeight.w500,
+    color: _paleColor,
+  );
+  TextStyle get registrationText => GoogleFonts.getFont(
+    _fontFamily,
+    fontSize: 12,
+    fontWeight: FontWeight.w400,
+    color: _thirdColor,
+  );
+  TextStyle get registrationLinkText => GoogleFonts.getFont(
+    _fontFamily,
+    fontSize: 12,
+    fontWeight: FontWeight.w400,
+    color: _linkColor,
+    decoration: TextDecoration.underline,
+    decorationColor: _linkColor,
+  );
+
+  TextStyle get authorizationError => GoogleFonts.getFont(
+    _fontFamily,
+    fontSize: 13,
+    fontWeight: FontWeight.w500,
+    color: _errorColor,
+  );
+  TextStyle get loginRemember => GoogleFonts.getFont(
+    _fontFamily,
+    fontSize: 14,
+    fontWeight: FontWeight.w500,
+    color: _thirdColor,
+  );
 }

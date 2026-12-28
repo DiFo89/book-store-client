@@ -6,6 +6,7 @@ import 'package:book_store_client/features/authorization/data/remote/repository/
 import 'package:book_store_client/features/authorization/data/remote/rest/mapper/rest_authorization_mapper.dart';
 import 'package:book_store_client/features/authorization/data/remote/rest/service/rest_authorization_service.dart';
 import 'package:book_store_client/features/authorization/data/remote/rest/rest_authorization_util.dart';
+import 'package:book_store_client/features/authorization/domain/model/authorization_model.dart';
 import 'package:book_store_client/features/authorization/domain/repository/authorization_repository.dart';
 import 'package:book_store_client/features/authorization/domain/repository/local_authorization_repository.dart';
 import 'package:book_store_client/features/authorization/domain/use_case/authorization_use_case.dart';
@@ -29,5 +30,7 @@ void registerAuthorization(GetIt getIt) {
   );
 
   getIt.registerSingleton(AuthorizationUseCase(getIt(), getIt()));
-  getIt.registerFactory(() => AuthorizationBloc(getIt()));
+  getIt.registerFactoryParam(
+    (p1, p2) => AuthorizationBloc(getIt(), p1 as AuthorizationModel?),
+  );
 }

@@ -94,6 +94,54 @@ abstract class AppLocalizations {
     Locale('en'),
     Locale('ru'),
   ];
+
+  /// No description provided for @loginTitle.
+  ///
+  /// In ru, this message translates to:
+  /// **'Вход'**
+  String get loginTitle;
+
+  /// No description provided for @loginSubtitle.
+  ///
+  /// In ru, this message translates to:
+  /// **'Введите логин и пароль, чтобы войти.'**
+  String get loginSubtitle;
+
+  /// No description provided for @loginButton.
+  ///
+  /// In ru, this message translates to:
+  /// **'Войти'**
+  String get loginButton;
+
+  /// No description provided for @passwordHint.
+  ///
+  /// In ru, this message translates to:
+  /// **'Пароль'**
+  String get passwordHint;
+
+  /// No description provided for @loginHint.
+  ///
+  /// In ru, this message translates to:
+  /// **'Логин'**
+  String get loginHint;
+
+  /// No description provided for @registrationLink.
+  ///
+  /// In ru, this message translates to:
+  /// **'зарегистрируйтесь'**
+  String get registrationLink;
+
+  /// No description provided for @registrationText.
+  ///
+  /// In ru, this message translates to:
+  /// **'Если у вас нет аккаунта, то '**
+  String get registrationText;
+
+  /// No description provided for @loginRememberAuth.
+  ///
+  /// In ru, this message translates to:
+  /// **'Запомнить'**
+  String get loginRememberAuth;
 }
 
 class _AppLocalizationsDelegate

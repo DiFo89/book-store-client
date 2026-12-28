@@ -1,5 +1,6 @@
 import 'package:book_store_client/core/router/multi_refresh_notifier.dart';
 import 'package:book_store_client/features/authorization/presentation/bloc/authorization_bloc.dart';
+import 'package:book_store_client/features/authorization/presentation/screen/login_screen.dart';
 import 'package:flutter/widgets.dart';
 import 'package:go_router/go_router.dart';
 
@@ -15,13 +16,21 @@ class AppRouter {
     return GoRouter(
       navigatorKey: _rootNavigatorKey,
       refreshListenable: notifier,
+      initialLocation: LoginScreen.routeName,
       redirect: (context, state) async {
         if (_authorizationBloc.state.isAuth) {
-          return 'auth_screen';
+          return LoginScreen.routeName;
         }
         return null;
       },
-      routes: [],
+      routes: [
+        GoRoute(
+          path: LoginScreen.routeName,
+          builder: (context, state) {
+            return LoginScreen();
+          },
+        ),
+      ],
     );
   }
 }

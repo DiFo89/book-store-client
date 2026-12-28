@@ -16,10 +16,60 @@ mixin _$CustomColorTheme {
       throw _CustomColorThemePrivateConstructorUsedError;
   Color get dialogBackground =>
       throw _CustomColorThemePrivateConstructorUsedError;
+  Color get baseShadow => throw _CustomColorThemePrivateConstructorUsedError;
+  Color get textFieldError =>
+      throw _CustomColorThemePrivateConstructorUsedError;
+  Color get textFieldCursor =>
+      throw _CustomColorThemePrivateConstructorUsedError;
+  Color get textFieldFocus =>
+      throw _CustomColorThemePrivateConstructorUsedError;
+  Color get textFieldUnfocus =>
+      throw _CustomColorThemePrivateConstructorUsedError;
+  Color get textFieldBackground =>
+      throw _CustomColorThemePrivateConstructorUsedError;
+  Color get primaryButtonBackground =>
+      throw _CustomColorThemePrivateConstructorUsedError;
+  Color get primaryButtonOverlay =>
+      throw _CustomColorThemePrivateConstructorUsedError;
+  Color get inactivePrimaryButtonBackground =>
+      throw _CustomColorThemePrivateConstructorUsedError;
+  Color get checkBoxActiveBackground =>
+      throw _CustomColorThemePrivateConstructorUsedError;
+  Color get checkBoxInactiveBackground =>
+      throw _CustomColorThemePrivateConstructorUsedError;
+  Color get checkBoxActiveCheck =>
+      throw _CustomColorThemePrivateConstructorUsedError;
+  Color get checkBoxActiveBorder =>
+      throw _CustomColorThemePrivateConstructorUsedError;
+  Color get checkBoxInactiveBorder =>
+      throw _CustomColorThemePrivateConstructorUsedError;
+  Color get authorizationPanelBackground =>
+      throw _CustomColorThemePrivateConstructorUsedError;
+  Color get authorizationErrorIcon =>
+      throw _CustomColorThemePrivateConstructorUsedError;
+  Color get authorizationErrorBackground =>
+      throw _CustomColorThemePrivateConstructorUsedError;
 
   CustomColorTheme copyWith({
     Color? scaffoldBackground,
     Color? dialogBackground,
+    Color? baseShadow,
+    Color? textFieldError,
+    Color? textFieldCursor,
+    Color? textFieldFocus,
+    Color? textFieldUnfocus,
+    Color? textFieldBackground,
+    Color? primaryButtonBackground,
+    Color? primaryButtonOverlay,
+    Color? inactivePrimaryButtonBackground,
+    Color? checkBoxActiveBackground,
+    Color? checkBoxInactiveBackground,
+    Color? checkBoxActiveCheck,
+    Color? checkBoxActiveBorder,
+    Color? checkBoxInactiveBorder,
+    Color? authorizationPanelBackground,
+    Color? authorizationErrorIcon,
+    Color? authorizationErrorBackground,
   }) => throw _CustomColorThemePrivateConstructorUsedError;
 
   CustomColorTheme copyWithDecoration(CustomColorThemeDecoration? decoration) =>
@@ -29,18 +79,94 @@ mixin _$CustomColorTheme {
 class _CustomColorTheme implements CustomColorTheme {
   final Color scaffoldBackground;
   final Color dialogBackground;
+  final Color baseShadow;
+  final Color textFieldError;
+  final Color textFieldCursor;
+  final Color textFieldFocus;
+  final Color textFieldUnfocus;
+  final Color textFieldBackground;
+  final Color primaryButtonBackground;
+  final Color primaryButtonOverlay;
+  final Color inactivePrimaryButtonBackground;
+  final Color checkBoxActiveBackground;
+  final Color checkBoxInactiveBackground;
+  final Color checkBoxActiveCheck;
+  final Color checkBoxActiveBorder;
+  final Color checkBoxInactiveBorder;
+  final Color authorizationPanelBackground;
+  final Color authorizationErrorIcon;
+  final Color authorizationErrorBackground;
 
   const _CustomColorTheme({
     required this.scaffoldBackground,
     required this.dialogBackground,
+    required this.baseShadow,
+    required this.textFieldError,
+    required this.textFieldCursor,
+    required this.textFieldFocus,
+    required this.textFieldUnfocus,
+    required this.textFieldBackground,
+    required this.primaryButtonBackground,
+    required this.primaryButtonOverlay,
+    required this.inactivePrimaryButtonBackground,
+    required this.checkBoxActiveBackground,
+    required this.checkBoxInactiveBackground,
+    required this.checkBoxActiveCheck,
+    required this.checkBoxActiveBorder,
+    required this.checkBoxInactiveBorder,
+    required this.authorizationPanelBackground,
+    required this.authorizationErrorIcon,
+    required this.authorizationErrorBackground,
   });
 
   _CustomColorTheme copyWith({
     Color? scaffoldBackground,
     Color? dialogBackground,
+    Color? baseShadow,
+    Color? textFieldError,
+    Color? textFieldCursor,
+    Color? textFieldFocus,
+    Color? textFieldUnfocus,
+    Color? textFieldBackground,
+    Color? primaryButtonBackground,
+    Color? primaryButtonOverlay,
+    Color? inactivePrimaryButtonBackground,
+    Color? checkBoxActiveBackground,
+    Color? checkBoxInactiveBackground,
+    Color? checkBoxActiveCheck,
+    Color? checkBoxActiveBorder,
+    Color? checkBoxInactiveBorder,
+    Color? authorizationPanelBackground,
+    Color? authorizationErrorIcon,
+    Color? authorizationErrorBackground,
   }) => _CustomColorTheme(
     scaffoldBackground: scaffoldBackground ?? this.scaffoldBackground,
     dialogBackground: dialogBackground ?? this.dialogBackground,
+    baseShadow: baseShadow ?? this.baseShadow,
+    textFieldError: textFieldError ?? this.textFieldError,
+    textFieldCursor: textFieldCursor ?? this.textFieldCursor,
+    textFieldFocus: textFieldFocus ?? this.textFieldFocus,
+    textFieldUnfocus: textFieldUnfocus ?? this.textFieldUnfocus,
+    textFieldBackground: textFieldBackground ?? this.textFieldBackground,
+    primaryButtonBackground:
+        primaryButtonBackground ?? this.primaryButtonBackground,
+    primaryButtonOverlay: primaryButtonOverlay ?? this.primaryButtonOverlay,
+    inactivePrimaryButtonBackground:
+        inactivePrimaryButtonBackground ?? this.inactivePrimaryButtonBackground,
+    checkBoxActiveBackground:
+        checkBoxActiveBackground ?? this.checkBoxActiveBackground,
+    checkBoxInactiveBackground:
+        checkBoxInactiveBackground ?? this.checkBoxInactiveBackground,
+    checkBoxActiveCheck: checkBoxActiveCheck ?? this.checkBoxActiveCheck,
+    checkBoxActiveBorder: checkBoxActiveBorder ?? this.checkBoxActiveBorder,
+    checkBoxInactiveBorder:
+        checkBoxInactiveBorder ?? this.checkBoxInactiveBorder,
+    authorizationPanelBackground:
+        authorizationPanelBackground ?? this.authorizationPanelBackground,
+    authorizationErrorIcon:
+        authorizationErrorIcon ?? this.authorizationErrorIcon,
+    authorizationErrorBackground:
+        authorizationErrorBackground ?? this.authorizationErrorBackground,
   );
 
   _CustomColorTheme copyWithDecoration(
@@ -50,6 +176,39 @@ class _CustomColorTheme implements CustomColorTheme {
           scaffoldBackground:
               decoration.scaffoldBackground ?? scaffoldBackground,
           dialogBackground: decoration.dialogBackground ?? dialogBackground,
+          baseShadow: decoration.baseShadow ?? baseShadow,
+          textFieldError: decoration.textFieldError ?? textFieldError,
+          textFieldCursor: decoration.textFieldCursor ?? textFieldCursor,
+          textFieldFocus: decoration.textFieldFocus ?? textFieldFocus,
+          textFieldUnfocus: decoration.textFieldUnfocus ?? textFieldUnfocus,
+          textFieldBackground:
+              decoration.textFieldBackground ?? textFieldBackground,
+          primaryButtonBackground:
+              decoration.primaryButtonBackground ?? primaryButtonBackground,
+          primaryButtonOverlay:
+              decoration.primaryButtonOverlay ?? primaryButtonOverlay,
+          inactivePrimaryButtonBackground:
+              decoration.inactivePrimaryButtonBackground ??
+              inactivePrimaryButtonBackground,
+          checkBoxActiveBackground:
+              decoration.checkBoxActiveBackground ?? checkBoxActiveBackground,
+          checkBoxInactiveBackground:
+              decoration.checkBoxInactiveBackground ??
+              checkBoxInactiveBackground,
+          checkBoxActiveCheck:
+              decoration.checkBoxActiveCheck ?? checkBoxActiveCheck,
+          checkBoxActiveBorder:
+              decoration.checkBoxActiveBorder ?? checkBoxActiveBorder,
+          checkBoxInactiveBorder:
+              decoration.checkBoxInactiveBorder ?? checkBoxInactiveBorder,
+          authorizationPanelBackground:
+              decoration.authorizationPanelBackground ??
+              authorizationPanelBackground,
+          authorizationErrorIcon:
+              decoration.authorizationErrorIcon ?? authorizationErrorIcon,
+          authorizationErrorBackground:
+              decoration.authorizationErrorBackground ??
+              authorizationErrorBackground,
         )
       : this;
 
@@ -68,6 +227,71 @@ class _CustomColorTheme implements CustomColorTheme {
         t,
       )!,
       dialogBackground: Color.lerp(a.dialogBackground, b.dialogBackground, t)!,
+      baseShadow: Color.lerp(a.baseShadow, b.baseShadow, t)!,
+      textFieldError: Color.lerp(a.textFieldError, b.textFieldError, t)!,
+      textFieldCursor: Color.lerp(a.textFieldCursor, b.textFieldCursor, t)!,
+      textFieldFocus: Color.lerp(a.textFieldFocus, b.textFieldFocus, t)!,
+      textFieldUnfocus: Color.lerp(a.textFieldUnfocus, b.textFieldUnfocus, t)!,
+      textFieldBackground: Color.lerp(
+        a.textFieldBackground,
+        b.textFieldBackground,
+        t,
+      )!,
+      primaryButtonBackground: Color.lerp(
+        a.primaryButtonBackground,
+        b.primaryButtonBackground,
+        t,
+      )!,
+      primaryButtonOverlay: Color.lerp(
+        a.primaryButtonOverlay,
+        b.primaryButtonOverlay,
+        t,
+      )!,
+      inactivePrimaryButtonBackground: Color.lerp(
+        a.inactivePrimaryButtonBackground,
+        b.inactivePrimaryButtonBackground,
+        t,
+      )!,
+      checkBoxActiveBackground: Color.lerp(
+        a.checkBoxActiveBackground,
+        b.checkBoxActiveBackground,
+        t,
+      )!,
+      checkBoxInactiveBackground: Color.lerp(
+        a.checkBoxInactiveBackground,
+        b.checkBoxInactiveBackground,
+        t,
+      )!,
+      checkBoxActiveCheck: Color.lerp(
+        a.checkBoxActiveCheck,
+        b.checkBoxActiveCheck,
+        t,
+      )!,
+      checkBoxActiveBorder: Color.lerp(
+        a.checkBoxActiveBorder,
+        b.checkBoxActiveBorder,
+        t,
+      )!,
+      checkBoxInactiveBorder: Color.lerp(
+        a.checkBoxInactiveBorder,
+        b.checkBoxInactiveBorder,
+        t,
+      )!,
+      authorizationPanelBackground: Color.lerp(
+        a.authorizationPanelBackground,
+        b.authorizationPanelBackground,
+        t,
+      )!,
+      authorizationErrorIcon: Color.lerp(
+        a.authorizationErrorIcon,
+        b.authorizationErrorIcon,
+        t,
+      )!,
+      authorizationErrorBackground: Color.lerp(
+        a.authorizationErrorBackground,
+        b.authorizationErrorBackground,
+        t,
+      )!,
     );
   }
 }
@@ -85,10 +309,44 @@ extension CustomColorThemeLerp on CustomColorTheme {
 class CustomColorThemeDecoration {
   final Color? scaffoldBackground;
   final Color? dialogBackground;
+  final Color? baseShadow;
+  final Color? textFieldError;
+  final Color? textFieldCursor;
+  final Color? textFieldFocus;
+  final Color? textFieldUnfocus;
+  final Color? textFieldBackground;
+  final Color? primaryButtonBackground;
+  final Color? primaryButtonOverlay;
+  final Color? inactivePrimaryButtonBackground;
+  final Color? checkBoxActiveBackground;
+  final Color? checkBoxInactiveBackground;
+  final Color? checkBoxActiveCheck;
+  final Color? checkBoxActiveBorder;
+  final Color? checkBoxInactiveBorder;
+  final Color? authorizationPanelBackground;
+  final Color? authorizationErrorIcon;
+  final Color? authorizationErrorBackground;
 
   const CustomColorThemeDecoration({
     this.scaffoldBackground,
     this.dialogBackground,
+    this.baseShadow,
+    this.textFieldError,
+    this.textFieldCursor,
+    this.textFieldFocus,
+    this.textFieldUnfocus,
+    this.textFieldBackground,
+    this.primaryButtonBackground,
+    this.primaryButtonOverlay,
+    this.inactivePrimaryButtonBackground,
+    this.checkBoxActiveBackground,
+    this.checkBoxInactiveBackground,
+    this.checkBoxActiveCheck,
+    this.checkBoxActiveBorder,
+    this.checkBoxInactiveBorder,
+    this.authorizationPanelBackground,
+    this.authorizationErrorIcon,
+    this.authorizationErrorBackground,
   });
 }
 

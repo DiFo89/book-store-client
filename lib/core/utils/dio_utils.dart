@@ -1,3 +1,4 @@
+import 'package:book_store_client/core/common/rest_error_model.dart';
 import 'package:dio/dio.dart';
 
 import '../common/response_model.dart';
@@ -21,7 +22,14 @@ class DioUtils {
       } else if (dioError.type == DioExceptionType.connectionError) {
         errorMessage = 'Connection error';
       } else if (dioError.type == DioExceptionType.badResponse) {
-        errorMessage = 'Server returns error: $statusCode';
+        try {
+          RestErrorModel error = RestErrorModel.fromJson(
+            dioError.response?.data,
+          );
+          errorMessage = error.message ?? 'Error on server: ${error.code}';
+        } catch (e) {
+          errorMessage = 'Error on server: $statusCode';
+        }
       }
       if (onDioError != null) {
         final String? errorResponse = await onDioError(dioError);

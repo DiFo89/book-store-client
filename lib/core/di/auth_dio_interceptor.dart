@@ -28,6 +28,6 @@ class AuthDioInterceptor extends Interceptor {
         _authorizationBloc.state is AuthorizationStateLogin) {
       _authorizationBloc.add(AuthorizationEventLogout());
     }
-    super.onError(err, handler);
+    return handler.next(err);
   }
 }

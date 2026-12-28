@@ -1,14 +1,19 @@
-import 'package:bloc/bloc.dart';
 import 'package:book_store_client/features/authorization/domain/command/authorization_login_command.dart';
 import 'package:book_store_client/features/authorization/domain/command/authorization_registration_command.dart';
 import 'package:book_store_client/features/authorization/domain/model/authorization_model.dart';
 import 'package:book_store_client/features/authorization/domain/use_case/authorization_use_case.dart';
 import 'package:book_store_client/features/authorization/presentation/bloc/authorization_event.dart';
 import 'package:book_store_client/features/authorization/presentation/bloc/authorization_state.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 
 class AuthorizationBloc extends Bloc<AuthorizationEvent, AuthorizationState> {
   final AuthorizationUseCase _useCase;
-  AuthorizationBloc(this._useCase) : super(AuthorizationStateInitial()) {
+  AuthorizationBloc(this._useCase, AuthorizationModel? initAuthorization)
+    : super(
+        initAuthorization != null
+            ? AuthorizationStateLogin(authorization: initAuthorization)
+            : AuthorizationStateInitial(),
+      ) {
     on<AuthorizationEventLogin>(_onAuthorizationEventLogin);
     on<AuthorizationEventLogout>(_onAuthorizationEventLogout);
     on<AuthorizationEventRegistration>(_onAuthorizationEventRegistration);

@@ -1,3 +1,20 @@
 {
-    "@@locale": "en"
+    "@@locale": "en",
+    "loginTitle": "Log in",
+    "@loginTitle": {},
+    "loginSubtitle": "Enter your login and password to log in.",
+    "@loginSubtitle": {},
+    "loginButton": "Log in",
+    "@loginButton": {},
+    "passwordHint": "Password",
+    "@passwordHint": {},
+    "loginHint": "Login",
+    "@loginHint": {},
+    "registrationLink": "register account",
+    "@registrationLink": {},
+    "registrationText": "If there is no account, then ",
+    "@registrationText": {},
+    "loginRememberAuth": "Remember",
+    "@loginRememberAuth": {}
+    
 }

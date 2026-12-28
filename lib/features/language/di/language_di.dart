@@ -2,6 +2,7 @@ import 'package:book_store_client/features/language/data/local/repository/shared
 import 'package:book_store_client/features/language/data/local/shared_prefs/mapper/shared_prefs_language_mapper.dart';
 import 'package:book_store_client/features/language/data/local/shared_prefs/service/shared_prefs_language_service.dart';
 import 'package:book_store_client/features/language/data/local/shared_prefs/shared_prefs_language_util.dart';
+import 'package:book_store_client/features/language/domain/model/language_model.dart';
 import 'package:book_store_client/features/language/domain/repository/local_language_repository.dart';
 import 'package:book_store_client/features/language/domain/use_case/language_use_case.dart';
 import 'package:get_it/get_it.dart';
@@ -16,5 +17,7 @@ void registerLanguage(GetIt getIt) {
     SharedPrefsLocalLanguageRepository(getIt()),
   );
   getIt.registerSingleton(LanguageUseCase(getIt()));
-  getIt.registerFactory(() => LanguageBloc(getIt()));
+  getIt.registerFactoryParam(
+    (p1, p2) => LanguageBloc(getIt(), p1 as LanguageModel?),
+  );
 }

@@ -1,9 +1,9 @@
-import 'package:bloc/bloc.dart';
 import 'package:book_store_client/features/cart/domain/command/create_cart_item_command.dart';
 import 'package:book_store_client/features/cart/domain/model/cart_model.dart';
 import 'package:book_store_client/features/cart/domain/use_case/cart_use_case.dart';
 import 'package:book_store_client/features/cart/presentation/bloc/cart_event.dart';
 import 'package:book_store_client/features/cart/presentation/bloc/cart_state.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 
 class CartBloc extends Bloc<CartEvent, CartState> {
   final CartUseCase _useCase;

@@ -1,4 +1,4 @@
-import 'package:bloc/bloc.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:book_store_client/features/order/domain/model/order_model.dart';
 import 'package:book_store_client/features/order/domain/use_case/order_use_case.dart';
 import 'package:book_store_client/features/order/presentation/bloc/order_event.dart';

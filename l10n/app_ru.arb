@@ -1,3 +1,19 @@
 {
-    "@@locale": "ru"
+    "@@locale": "ru",
+    "loginTitle": "Вход",
+    "@loginTitle": {},
+    "loginSubtitle": "Введите логин и пароль, чтобы войти.",
+    "@loginSubtitle": {},
+    "loginButton": "Войти",
+    "@loginButton": {},
+    "passwordHint": "Пароль",
+    "@passwordHint": {},
+    "loginHint": "Логин",
+    "@loginHint": {},
+    "registrationLink": "зарегистрируйтесь",
+    "@registrationLink": {},
+    "registrationText": "Если у вас нет аккаунта, то ",
+    "@registrationText": {},
+    "loginRememberAuth": "Запомнить",
+    "@loginRememberAuth": {}
 }
