@@ -32,4 +32,38 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get loginRememberAuth => 'Запомнить';
+
+  @override
+  String get registrationTitle => 'Регистрация';
+
+  @override
+  String get registrationSubtitle =>
+      'Заполните данные профиля, чтобы зарегистрироваться';
+
+  @override
+  String get repeatPasswordHint => 'Повторите пароль';
+
+  @override
+  String get emailHint => 'Email';
+
+  @override
+  String get firstNameHint => 'Имя';
+
+  @override
+  String get lastNameHint => 'Фамилия';
+
+  @override
+  String get secondNameHint => 'Отчество';
+
+  @override
+  String get registrationButtonTitle => 'Зарегистрироваться';
+
+  @override
+  String get emailValidationError => 'Неверный формат email';
+
+  @override
+  String get profileScreenTitle => 'Профиль';
+
+  @override
+  String get profileScreenSubtitle => 'Редактирование данных профиля';
 }

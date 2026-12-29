@@ -20,6 +20,7 @@ class CustomTextTheme with _$CustomTextTheme {
     @ThemeProperty() required TextStyle registrationLinkText,
     @ThemeProperty() required TextStyle authorizationError,
     @ThemeProperty() required TextStyle loginRemember,
+    @ThemeProperty() required TextStyle screenSubtitle,
   }) = _CustomTextTheme;
 
   static CustomTextThemeExtension get defaults {
@@ -39,6 +40,7 @@ class CustomTextTheme with _$CustomTextTheme {
         registrationLinkText: textStyles.registrationLinkText,
         authorizationError: textStyles.authorizationError,
         loginRemember: textStyles.loginRemember,
+        screenSubtitle: textStyles.screenSubtitle,
       ),
     );
   }

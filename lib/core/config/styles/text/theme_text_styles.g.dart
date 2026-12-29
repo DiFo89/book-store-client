@@ -37,6 +37,8 @@ mixin _$CustomTextTheme {
       throw _CustomTextThemePrivateConstructorUsedError;
   TextStyle get loginRemember =>
       throw _CustomTextThemePrivateConstructorUsedError;
+  TextStyle get screenSubtitle =>
+      throw _CustomTextThemePrivateConstructorUsedError;
 
   CustomTextTheme copyWith({
     TextStyle? defaultError,
@@ -52,6 +54,7 @@ mixin _$CustomTextTheme {
     TextStyle? registrationLinkText,
     TextStyle? authorizationError,
     TextStyle? loginRemember,
+    TextStyle? screenSubtitle,
   }) => throw _CustomTextThemePrivateConstructorUsedError;
 
   CustomTextTheme copyWithDecoration(CustomTextThemeDecoration? decoration) =>
@@ -72,6 +75,7 @@ class _CustomTextTheme implements CustomTextTheme {
   final TextStyle registrationLinkText;
   final TextStyle authorizationError;
   final TextStyle loginRemember;
+  final TextStyle screenSubtitle;
 
   const _CustomTextTheme({
     required this.defaultError,
@@ -87,6 +91,7 @@ class _CustomTextTheme implements CustomTextTheme {
     required this.registrationLinkText,
     required this.authorizationError,
     required this.loginRemember,
+    required this.screenSubtitle,
   });
 
   _CustomTextTheme copyWith({
@@ -103,6 +108,7 @@ class _CustomTextTheme implements CustomTextTheme {
     TextStyle? registrationLinkText,
     TextStyle? authorizationError,
     TextStyle? loginRemember,
+    TextStyle? screenSubtitle,
   }) => _CustomTextTheme(
     defaultError: defaultError ?? this.defaultError,
     screenTitle: screenTitle ?? this.screenTitle,
@@ -117,6 +123,7 @@ class _CustomTextTheme implements CustomTextTheme {
     registrationLinkText: registrationLinkText ?? this.registrationLinkText,
     authorizationError: authorizationError ?? this.authorizationError,
     loginRemember: loginRemember ?? this.loginRemember,
+    screenSubtitle: screenSubtitle ?? this.screenSubtitle,
   );
 
   _CustomTextTheme copyWithDecoration(CustomTextThemeDecoration? decoration) =>
@@ -141,6 +148,7 @@ class _CustomTextTheme implements CustomTextTheme {
           authorizationError:
               decoration.authorizationError ?? authorizationError,
           loginRemember: decoration.loginRemember ?? loginRemember,
+          screenSubtitle: decoration.screenSubtitle ?? screenSubtitle,
         )
       : this;
 
@@ -194,6 +202,7 @@ class _CustomTextTheme implements CustomTextTheme {
         t,
       )!,
       loginRemember: TextStyle.lerp(a.loginRemember, b.loginRemember, t)!,
+      screenSubtitle: TextStyle.lerp(a.screenSubtitle, b.screenSubtitle, t)!,
     );
   }
 }
@@ -222,6 +231,7 @@ class CustomTextThemeDecoration {
   final TextStyle? registrationLinkText;
   final TextStyle? authorizationError;
   final TextStyle? loginRemember;
+  final TextStyle? screenSubtitle;
 
   const CustomTextThemeDecoration({
     this.defaultError,
@@ -237,6 +247,7 @@ class CustomTextThemeDecoration {
     this.registrationLinkText,
     this.authorizationError,
     this.loginRemember,
+    this.screenSubtitle,
   });
 }
 

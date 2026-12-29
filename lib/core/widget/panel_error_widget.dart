@@ -1,9 +1,9 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../../../core/config/constants/style_constants.dart';
-import '../../../../core/extensions/context_extension.dart';
+import '../config/constants/style_constants.dart';
+import '../extensions/context_extension.dart';
 
-class AuthorizationErrorWidget extends StatelessWidget {
+class PanelErrorWidget extends StatelessWidget {
   final String message;
   const new({super.key, required this.message});
 

@@ -25,6 +25,12 @@ class CustomColorTheme with _$CustomColorTheme {
     @ThemeProperty() required Color authorizationPanelBackground,
     @ThemeProperty() required Color authorizationErrorIcon,
     @ThemeProperty() required Color authorizationErrorBackground,
+    @ThemeProperty() required Color textFieldSuffixIcon,
+    @ThemeProperty() required Color textFieldRequiredIcon,
+    @ThemeProperty() required Color panelBackground,
+    @ThemeProperty() required Color screenBackButtonBackground,
+    @ThemeProperty() required Color screenBackButtonIcon,
+    @ThemeProperty() required Color screenBackButtonHover,
   }) = _CustomColorTheme;
 
   static CustomColorThemeExtension get defaults => CustomColorThemeExtension(
@@ -48,6 +54,12 @@ class CustomColorTheme with _$CustomColorTheme {
       authorizationPanelBackground: Colors.white,
       authorizationErrorBackground: const Color.fromARGB(33, 244, 67, 54),
       authorizationErrorIcon: Colors.red,
+      textFieldSuffixIcon: Color.fromARGB(255, 212, 212, 212),
+      textFieldRequiredIcon: Colors.red,
+      panelBackground: Colors.white,
+      screenBackButtonBackground: Colors.white,
+      screenBackButtonHover: Colors.grey,
+      screenBackButtonIcon: const Color.fromARGB(255, 69, 69, 69),
     ),
   );
 }

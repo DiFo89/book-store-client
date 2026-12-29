@@ -49,6 +49,18 @@ mixin _$CustomColorTheme {
       throw _CustomColorThemePrivateConstructorUsedError;
   Color get authorizationErrorBackground =>
       throw _CustomColorThemePrivateConstructorUsedError;
+  Color get textFieldSuffixIcon =>
+      throw _CustomColorThemePrivateConstructorUsedError;
+  Color get textFieldRequiredIcon =>
+      throw _CustomColorThemePrivateConstructorUsedError;
+  Color get panelBackground =>
+      throw _CustomColorThemePrivateConstructorUsedError;
+  Color get screenBackButtonBackground =>
+      throw _CustomColorThemePrivateConstructorUsedError;
+  Color get screenBackButtonIcon =>
+      throw _CustomColorThemePrivateConstructorUsedError;
+  Color get screenBackButtonHover =>
+      throw _CustomColorThemePrivateConstructorUsedError;
 
   CustomColorTheme copyWith({
     Color? scaffoldBackground,
@@ -70,6 +82,12 @@ mixin _$CustomColorTheme {
     Color? authorizationPanelBackground,
     Color? authorizationErrorIcon,
     Color? authorizationErrorBackground,
+    Color? textFieldSuffixIcon,
+    Color? textFieldRequiredIcon,
+    Color? panelBackground,
+    Color? screenBackButtonBackground,
+    Color? screenBackButtonIcon,
+    Color? screenBackButtonHover,
   }) => throw _CustomColorThemePrivateConstructorUsedError;
 
   CustomColorTheme copyWithDecoration(CustomColorThemeDecoration? decoration) =>
@@ -96,6 +114,12 @@ class _CustomColorTheme implements CustomColorTheme {
   final Color authorizationPanelBackground;
   final Color authorizationErrorIcon;
   final Color authorizationErrorBackground;
+  final Color textFieldSuffixIcon;
+  final Color textFieldRequiredIcon;
+  final Color panelBackground;
+  final Color screenBackButtonBackground;
+  final Color screenBackButtonIcon;
+  final Color screenBackButtonHover;
 
   const _CustomColorTheme({
     required this.scaffoldBackground,
@@ -117,6 +141,12 @@ class _CustomColorTheme implements CustomColorTheme {
     required this.authorizationPanelBackground,
     required this.authorizationErrorIcon,
     required this.authorizationErrorBackground,
+    required this.textFieldSuffixIcon,
+    required this.textFieldRequiredIcon,
+    required this.panelBackground,
+    required this.screenBackButtonBackground,
+    required this.screenBackButtonIcon,
+    required this.screenBackButtonHover,
   });
 
   _CustomColorTheme copyWith({
@@ -139,6 +169,12 @@ class _CustomColorTheme implements CustomColorTheme {
     Color? authorizationPanelBackground,
     Color? authorizationErrorIcon,
     Color? authorizationErrorBackground,
+    Color? textFieldSuffixIcon,
+    Color? textFieldRequiredIcon,
+    Color? panelBackground,
+    Color? screenBackButtonBackground,
+    Color? screenBackButtonIcon,
+    Color? screenBackButtonHover,
   }) => _CustomColorTheme(
     scaffoldBackground: scaffoldBackground ?? this.scaffoldBackground,
     dialogBackground: dialogBackground ?? this.dialogBackground,
@@ -167,6 +203,13 @@ class _CustomColorTheme implements CustomColorTheme {
         authorizationErrorIcon ?? this.authorizationErrorIcon,
     authorizationErrorBackground:
         authorizationErrorBackground ?? this.authorizationErrorBackground,
+    textFieldSuffixIcon: textFieldSuffixIcon ?? this.textFieldSuffixIcon,
+    textFieldRequiredIcon: textFieldRequiredIcon ?? this.textFieldRequiredIcon,
+    panelBackground: panelBackground ?? this.panelBackground,
+    screenBackButtonBackground:
+        screenBackButtonBackground ?? this.screenBackButtonBackground,
+    screenBackButtonIcon: screenBackButtonIcon ?? this.screenBackButtonIcon,
+    screenBackButtonHover: screenBackButtonHover ?? this.screenBackButtonHover,
   );
 
   _CustomColorTheme copyWithDecoration(
@@ -209,6 +252,18 @@ class _CustomColorTheme implements CustomColorTheme {
           authorizationErrorBackground:
               decoration.authorizationErrorBackground ??
               authorizationErrorBackground,
+          textFieldSuffixIcon:
+              decoration.textFieldSuffixIcon ?? textFieldSuffixIcon,
+          textFieldRequiredIcon:
+              decoration.textFieldRequiredIcon ?? textFieldRequiredIcon,
+          panelBackground: decoration.panelBackground ?? panelBackground,
+          screenBackButtonBackground:
+              decoration.screenBackButtonBackground ??
+              screenBackButtonBackground,
+          screenBackButtonIcon:
+              decoration.screenBackButtonIcon ?? screenBackButtonIcon,
+          screenBackButtonHover:
+              decoration.screenBackButtonHover ?? screenBackButtonHover,
         )
       : this;
 
@@ -292,6 +347,32 @@ class _CustomColorTheme implements CustomColorTheme {
         b.authorizationErrorBackground,
         t,
       )!,
+      textFieldSuffixIcon: Color.lerp(
+        a.textFieldSuffixIcon,
+        b.textFieldSuffixIcon,
+        t,
+      )!,
+      textFieldRequiredIcon: Color.lerp(
+        a.textFieldRequiredIcon,
+        b.textFieldRequiredIcon,
+        t,
+      )!,
+      panelBackground: Color.lerp(a.panelBackground, b.panelBackground, t)!,
+      screenBackButtonBackground: Color.lerp(
+        a.screenBackButtonBackground,
+        b.screenBackButtonBackground,
+        t,
+      )!,
+      screenBackButtonIcon: Color.lerp(
+        a.screenBackButtonIcon,
+        b.screenBackButtonIcon,
+        t,
+      )!,
+      screenBackButtonHover: Color.lerp(
+        a.screenBackButtonHover,
+        b.screenBackButtonHover,
+        t,
+      )!,
     );
   }
 }
@@ -326,6 +407,12 @@ class CustomColorThemeDecoration {
   final Color? authorizationPanelBackground;
   final Color? authorizationErrorIcon;
   final Color? authorizationErrorBackground;
+  final Color? textFieldSuffixIcon;
+  final Color? textFieldRequiredIcon;
+  final Color? panelBackground;
+  final Color? screenBackButtonBackground;
+  final Color? screenBackButtonIcon;
+  final Color? screenBackButtonHover;
 
   const CustomColorThemeDecoration({
     this.scaffoldBackground,
@@ -347,6 +434,12 @@ class CustomColorThemeDecoration {
     this.authorizationPanelBackground,
     this.authorizationErrorIcon,
     this.authorizationErrorBackground,
+    this.textFieldSuffixIcon,
+    this.textFieldRequiredIcon,
+    this.panelBackground,
+    this.screenBackButtonBackground,
+    this.screenBackButtonIcon,
+    this.screenBackButtonHover,
   });
 }
 

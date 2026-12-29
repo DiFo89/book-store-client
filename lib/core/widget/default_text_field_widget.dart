@@ -19,6 +19,7 @@ class TextFieldWidget extends StatelessWidget {
   final VoidCallback? onTap;
   final VoidCallback? onEndEditing;
   final bool obfuscating;
+  final String? Function(String? value)? validator;
   final double? width;
 
   const TextFieldWidget({
@@ -39,6 +40,7 @@ class TextFieldWidget extends StatelessWidget {
     this.prefix,
     this.obfuscating = false,
     this.width,
+    this.validator,
   });
 
   @override
@@ -62,14 +64,20 @@ class TextFieldWidget extends StatelessWidget {
               }
             },
             validator: (value) {
+              if (validator != null) {
+                final validatorResult = validator!(value);
+                if (validatorResult != null) {
+                  return validatorResult;
+                }
+              }
               if (!isValid) {
                 return null;
               }
               if (value == null || value.isEmpty) {
-                return '';
+                return 'Обязательное поле';
               }
               if (formatter != null && !formatter!.isFill()) {
-                return '';
+                return 'Неверный формат';
               }
               return null;
             },
@@ -88,7 +96,7 @@ class TextFieldWidget extends StatelessWidget {
             decoration: InputDecoration(
               prefix: prefix,
               //suffixIcon: suffix,
-              errorStyle: const TextStyle(height: 0, fontSize: 0),
+              errorStyle: context.textStyles.textFieldError,
               contentPadding: const EdgeInsets.symmetric(
                 horizontal: 16,
                 vertical: 14,
@@ -128,6 +136,27 @@ class TextFieldWidget extends StatelessWidget {
               filled: true,
             ),
           ),
+          if (isValid)
+            Positioned(
+              left: 6,
+              top: 0,
+              child: SizedBox(
+                width: 1,
+                height: 1,
+                child: OverflowBox(
+                  maxHeight: 18,
+                  maxWidth: 18,
+                  child: Text(
+                    '*',
+                    style: TextStyle(
+                      color: context.colors.textFieldRequiredIcon,
+                      height: 1,
+                      fontSize: 18,
+                    ),
+                  ),
+                ),
+              ),
+            ),
           if (suffix != null)
             Positioned(top: 6, right: 6, bottom: 6, child: suffix!),
         ],

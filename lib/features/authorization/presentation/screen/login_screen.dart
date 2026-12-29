@@ -6,7 +6,8 @@ import 'package:book_store_client/core/widget/primary_button_widget.dart';
 import 'package:book_store_client/features/authorization/presentation/bloc/authorization_bloc.dart';
 import 'package:book_store_client/features/authorization/presentation/bloc/authorization_event.dart';
 import 'package:book_store_client/features/authorization/presentation/bloc/authorization_state.dart';
-import 'package:book_store_client/features/authorization/presentation/widget/authorization_error_widget.dart';
+import 'package:book_store_client/features/authorization/presentation/screen/registration_screen.dart';
+import 'package:book_store_client/core/widget/panel_error_widget.dart';
 import 'package:book_store_client/features/credentials/presentation/bloc/credentials_bloc.dart';
 import 'package:book_store_client/features/credentials/presentation/bloc/credentials_event.dart';
 import 'package:book_store_client/features/credentials/presentation/bloc/credentials_state.dart';
@@ -30,12 +31,14 @@ class _LoginScreenState extends State<LoginScreen> {
   late final TextEditingController _loginController;
   late final TextEditingController _passwordController;
   late final ValueNotifier<bool> _remember;
+  late final ValueNotifier<bool> _hideObfuscating;
 
   @override
   void initState() {
     _loginController = TextEditingController();
     _passwordController = TextEditingController();
     _remember = ValueNotifier(false);
+    _hideObfuscating = ValueNotifier(false);
     super.initState();
   }
 
@@ -43,6 +46,8 @@ class _LoginScreenState extends State<LoginScreen> {
   void dispose() {
     _loginController.dispose();
     _passwordController.dispose();
+    _remember.dispose();
+    _hideObfuscating.dispose();
     super.dispose();
   }
 
@@ -149,14 +154,37 @@ class _LoginScreenState extends State<LoginScreen> {
                             ),
 
                             gapH8,
-                            TextFieldWidget(
-                              width: 300,
-                              controller: _passwordController,
-                              keyboardType: TextInputType.text,
-                              placeholder: context.localization.passwordHint,
-                              obfuscating: true,
-
-                              isValid: true,
+                            ValueListenableBuilder(
+                              valueListenable: _hideObfuscating,
+                              builder: (context, value, child) {
+                                return TextFieldWidget(
+                                  width: 300,
+                                  controller: _passwordController,
+                                  keyboardType: TextInputType.text,
+                                  placeholder:
+                                      context.localization.passwordHint,
+                                  obfuscating: value,
+                                  suffix: IconButton(
+                                    onPressed: () {
+                                      _hideObfuscating.value =
+                                          !_hideObfuscating.value;
+                                    },
+                                    constraints: const BoxConstraints(),
+                                    padding: const EdgeInsets.all(6),
+                                    style: const ButtonStyle(
+                                      tapTargetSize:
+                                          MaterialTapTargetSize.shrinkWrap,
+                                    ),
+                                    icon: Icon(
+                                      value
+                                          ? Icons.remove_red_eye_rounded
+                                          : Icons.remove_red_eye_outlined,
+                                      color: context.colors.textFieldSuffixIcon,
+                                    ),
+                                  ),
+                                  isValid: true,
+                                );
+                              },
                             ),
                             gapH8,
                             Row(
@@ -193,7 +221,7 @@ class _LoginScreenState extends State<LoginScreen> {
                                   children: [
                                     SizedBox(
                                       width: double.infinity,
-                                      child: AuthorizationErrorWidget(
+                                      child: PanelErrorWidget(
                                         message: state.message,
                                       ),
                                     ),
@@ -254,7 +282,9 @@ class _LoginScreenState extends State<LoginScreen> {
                                         context.textStyles.registrationLinkText,
                                     recognizer: TapGestureRecognizer()
                                       ..onTap = () async {
-                                        context.go('');
+                                        context.go(
+                                          '${GoRouter.of(context).routerDelegate.currentConfiguration.fullPath}${RegistrationScreen.routeName}',
+                                        );
                                       },
                                   ),
                                 ],

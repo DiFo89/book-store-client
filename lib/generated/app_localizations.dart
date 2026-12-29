@@ -142,6 +142,72 @@ abstract class AppLocalizations {
   /// In ru, this message translates to:
   /// **'Запомнить'**
   String get loginRememberAuth;
+
+  /// No description provided for @registrationTitle.
+  ///
+  /// In ru, this message translates to:
+  /// **'Регистрация'**
+  String get registrationTitle;
+
+  /// No description provided for @registrationSubtitle.
+  ///
+  /// In ru, this message translates to:
+  /// **'Заполните данные профиля, чтобы зарегистрироваться'**
+  String get registrationSubtitle;
+
+  /// No description provided for @repeatPasswordHint.
+  ///
+  /// In ru, this message translates to:
+  /// **'Повторите пароль'**
+  String get repeatPasswordHint;
+
+  /// No description provided for @emailHint.
+  ///
+  /// In ru, this message translates to:
+  /// **'Email'**
+  String get emailHint;
+
+  /// No description provided for @firstNameHint.
+  ///
+  /// In ru, this message translates to:
+  /// **'Имя'**
+  String get firstNameHint;
+
+  /// No description provided for @lastNameHint.
+  ///
+  /// In ru, this message translates to:
+  /// **'Фамилия'**
+  String get lastNameHint;
+
+  /// No description provided for @secondNameHint.
+  ///
+  /// In ru, this message translates to:
+  /// **'Отчество'**
+  String get secondNameHint;
+
+  /// No description provided for @registrationButtonTitle.
+  ///
+  /// In ru, this message translates to:
+  /// **'Зарегистрироваться'**
+  String get registrationButtonTitle;
+
+  /// No description provided for @emailValidationError.
+  ///
+  /// In ru, this message translates to:
+  /// **'Неверный формат email'**
+  String get emailValidationError;
+
+  /// No description provided for @profileScreenTitle.
+  ///
+  /// In ru, this message translates to:
+  /// **'Профиль'**
+  String get profileScreenTitle;
+
+  /// No description provided for @profileScreenSubtitle.
+  ///
+  /// In ru, this message translates to:
+  /// **'Редактирование данных профиля'**
+  String get profileScreenSubtitle;
 }
 
 class _AppLocalizationsDelegate

@@ -32,4 +32,37 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get loginRememberAuth => 'Remember';
+
+  @override
+  String get registrationTitle => 'Registration';
+
+  @override
+  String get registrationSubtitle => 'Enter your profile details to register.';
+
+  @override
+  String get repeatPasswordHint => 'Repeat password';
+
+  @override
+  String get emailHint => 'Email';
+
+  @override
+  String get firstNameHint => 'First name';
+
+  @override
+  String get lastNameHint => 'Last name';
+
+  @override
+  String get secondNameHint => 'Second name';
+
+  @override
+  String get registrationButtonTitle => 'Register';
+
+  @override
+  String get emailValidationError => 'Wrong email format';
+
+  @override
+  String get profileScreenTitle => 'Profile';
+
+  @override
+  String get profileScreenSubtitle => 'Editing profile data';
 }
