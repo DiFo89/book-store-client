@@ -66,4 +66,13 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get profileScreenSubtitle => 'Редактирование данных профиля';
+
+  @override
+  String get profileEditButton => 'Редактировать';
+
+  @override
+  String get emailValiddationLongerError => 'Слишком длинный email';
+
+  @override
+  String get exitProfileButtonTitle => 'Выйти';
 }

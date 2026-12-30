@@ -37,6 +37,13 @@
     "profileScreenTitle": "Profile",
     "@profileScreenTitle": {},
     "profileScreenSubtitle": "Editing profile data",
-    "@profileScreenSubtitle": {}
+    "@profileScreenSubtitle": {},
+    "profileEditButton": "Edit",
+    "@profileEditButton": {},
+    "emailValiddationLongerError": "Email is too long",
+    "@emailValiddationLongerError": {},
+    "exitProfileButtonTitle": "Log out",
+    "@exitProfileButtonTitle": {}
+    
     
 }

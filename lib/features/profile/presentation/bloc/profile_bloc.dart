@@ -21,7 +21,7 @@ class ProfileBloc extends Bloc<ProfileEvent, ProfileState> {
     final response = await _useCase.getProfile();
     response.when(
       success: (data) {
-        emit(ProfileStateLoaded(data));
+        emit(ProfileStateLoaded(profile: data));
       },
       failure: (error) {
         emit(ProfileStateError(message: error.displayMessage));
@@ -44,7 +44,7 @@ class ProfileBloc extends Bloc<ProfileEvent, ProfileState> {
     );
     response.when(
       success: (data) {
-        emit(ProfileStateLoaded(data));
+        emit(ProfileStateLoaded(profile: data));
       },
       failure: (error) {
         emit(ProfileStateError(message: error.displayMessage));
@@ -60,7 +60,7 @@ class ProfileBloc extends Bloc<ProfileEvent, ProfileState> {
     final response = await _useCase.updateProfilePhoto(event.avatar);
     response.when(
       success: (data) {
-        emit(ProfileStateLoaded(data));
+        emit(ProfileStateLoaded(profile: data));
       },
       failure: (error) {
         emit(ProfileStateError(message: error.displayMessage));

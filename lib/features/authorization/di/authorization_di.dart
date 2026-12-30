@@ -10,12 +10,24 @@ import 'package:book_store_client/features/authorization/domain/model/authorizat
 import 'package:book_store_client/features/authorization/domain/repository/authorization_repository.dart';
 import 'package:book_store_client/features/authorization/domain/repository/local_authorization_repository.dart';
 import 'package:book_store_client/features/authorization/domain/use_case/authorization_use_case.dart';
+import 'package:dio/dio.dart';
 import 'package:get_it/get_it.dart';
 
+import '../../../core/config/constants/url_store.dart';
 import '../presentation/bloc/authorization_bloc.dart';
 
-void registerAuthorization(GetIt getIt) {
-  getIt.registerSingleton(RestAuthorizationService(getIt()));
+void registerAuthorization(GetIt getIt, AuthorizationModel? initAuthorization) {
+  getIt.registerSingleton(AuthorizationBloc(getIt(), initAuthorization));
+}
+
+void registerPreBootAuthorization(GetIt getIt) {
+  final dio = Dio(
+    BaseOptions(
+      baseUrl: UrlStore.baseUrl,
+      headers: {'content-type': 'application/json'},
+    ),
+  );
+  getIt.registerSingleton(RestAuthorizationService(dio));
   getIt.registerSingleton(RestAuthorizationMapper());
   getIt.registerSingleton(RestAuthorizationUtil(getIt(), getIt()));
   getIt.registerSingleton<AuthorizationRepository>(
@@ -30,7 +42,4 @@ void registerAuthorization(GetIt getIt) {
   );
 
   getIt.registerSingleton(AuthorizationUseCase(getIt(), getIt()));
-  getIt.registerFactoryParam(
-    (p1, p2) => AuthorizationBloc(getIt(), p1 as AuthorizationModel?),
-  );
 }

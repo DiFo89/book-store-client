@@ -14,37 +14,26 @@ import 'core/config/constants/project_locales.dart';
 import 'core/utils/other_utils.dart';
 
 Future<void> main() async {
-  await GetItCompositionRoot().composeDependencies();
+  final composition = GetItCompositionRoot();
+  await composition.composeBootDependencies();
+  final LanguageModel languageModel = await OtherUtils.getLanguageFromCache();
   final AuthorizationModel? authorizationModel =
       await OtherUtils.getAuthorizationFromCache();
-  final LanguageModel languageModel = await OtherUtils.getLanguageFromCache();
-  runApp(
-    MainApp(
-      languageModel: languageModel,
-      authorizationModel: authorizationModel,
-    ),
-  );
+  await composition.composeDependencies(authorizationModel);
+
+  runApp(MainApp(languageModel: languageModel));
 }
 
 class MainApp extends StatelessWidget {
-  final AuthorizationModel? authorizationModel;
   final LanguageModel languageModel;
 
-  const MainApp({
-    super.key,
-    required this.authorizationModel,
-    required this.languageModel,
-  });
+  const MainApp({super.key, required this.languageModel});
 
   @override
   Widget build(BuildContext context) {
     return MultiBlocProvider(
       providers: [
-        BlocProvider(
-          create: (context) {
-            return GetIt.I<AuthorizationBloc>(param1: authorizationModel);
-          },
-        ),
+        BlocProvider.value(value: GetIt.I<AuthorizationBloc>()),
         BlocProvider(
           create: (context) {
             return GetIt.I<LanguageBloc>(param1: languageModel);

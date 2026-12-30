@@ -1,6 +1,8 @@
 import 'package:book_store_client/core/config/constants/url_store.dart';
 import 'package:book_store_client/core/di/auth_dio_interceptor.dart';
+import 'package:book_store_client/core/services/file_picker/di/file_picker_di.dart';
 import 'package:book_store_client/features/authorization/di/authorization_di.dart';
+import 'package:book_store_client/features/authorization/domain/model/authorization_model.dart';
 import 'package:book_store_client/features/book/di/book_di.dart';
 import 'package:book_store_client/features/cart/di/cart_di.dart';
 import 'package:book_store_client/features/credentials/di/credentials_di.dart';
@@ -15,13 +17,20 @@ import 'package:shared_preferences/shared_preferences.dart';
 class GetItCompositionRoot {
   final GetIt _getIt;
   GetItCompositionRoot() : _getIt = GetIt.instance;
-  Future<void> composeDependencies() async {
+  Future<void> composeBootDependencies() async {
     final SharedPreferences sharedPreferences =
         await SharedPreferences.getInstance();
     _getIt.registerSingleton<SharedPreferences>(
       sharedPreferences,
       signalsReady: true,
     );
+    registerPreBootAuthorization(_getIt);
+    registerLanguage(_getIt);
+  }
+
+  Future<void> composeDependencies(
+    AuthorizationModel? initAuthorization,
+  ) async {
     _getIt.registerSingleton(
       Dio(
         BaseOptions(
@@ -30,12 +39,12 @@ class GetItCompositionRoot {
         ),
       ),
     );
+    registerFilePicker(_getIt);
 
-    registerAuthorization(_getIt);
+    registerAuthorization(_getIt, initAuthorization);
 
     _getIt<Dio>().interceptors.add(AuthDioInterceptor(_getIt()));
 
-    registerLanguage(_getIt);
     registerProfile(_getIt);
     registerBook(_getIt);
     registerCart(_getIt);

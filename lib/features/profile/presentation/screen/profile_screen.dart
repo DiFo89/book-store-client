@@ -17,6 +17,7 @@ class ProfileScreen extends StatelessWidget {
       backgroundColor: context.colors.scaffoldBackground,
       body: ScreenBoundWidget(
         child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
           mainAxisSize: MainAxisSize.min,
           children: [
             ScreenHeaderWidget(

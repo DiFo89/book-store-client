@@ -44,19 +44,19 @@ class ScreenHeaderWidget extends StatelessWidget {
             ),
           ),
           gapW16,
-          Flexible(
-            fit: FlexFit.loose,
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(title, style: context.textStyles.screenTitle),
-                gapH8,
-                Text(subtitle, style: context.textStyles.screenSubtitle),
-              ],
-            ),
-          ),
         ],
+        Flexible(
+          fit: FlexFit.loose,
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(title, style: context.textStyles.screenTitle),
+              gapH4,
+              Text(subtitle, style: context.textStyles.screenSubtitle),
+            ],
+          ),
+        ),
       ],
     );
   }

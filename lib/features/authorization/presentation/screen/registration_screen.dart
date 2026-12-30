@@ -68,11 +68,6 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
         providers: [
           BlocProvider(
             create: (context) {
-              return GetIt.I<AuthorizationBloc>();
-            },
-          ),
-          BlocProvider(
-            create: (context) {
               return GetIt.I<CredentialsBloc>()..add(CredentialsEventFetch());
             },
           ),

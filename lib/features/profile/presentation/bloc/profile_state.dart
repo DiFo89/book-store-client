@@ -8,24 +8,33 @@ class ProfileStateInitial extends ProfileState {
   List<Object?> get props => [];
 }
 
-class ProfileStateLoading extends ProfileState {
+class ProfileStateData extends ProfileState {
+  final UserModel? profile;
+
+  new({required this.profile});
+
+  @override
+  List<Object?> get props => [profile];
+}
+
+class ProfileStateLoading extends ProfileStateData {
+  new({super.profile});
+
   @override
   List<Object?> get props => [];
 }
 
-class ProfileStateError extends ProfileState {
+class ProfileStateError extends ProfileStateData {
   final String message;
 
-  new({required this.message});
+  new({required this.message, super.profile});
 
   @override
   List<Object?> get props => [message];
 }
 
-class ProfileStateLoaded extends ProfileState {
-  final UserModel profile;
-
-  new(this.profile);
+class ProfileStateLoaded extends ProfileStateData {
+  new({required UserModel profile}) : super(profile: profile);
 
   @override
   List<Object?> get props => [profile];

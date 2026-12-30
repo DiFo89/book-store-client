@@ -37,5 +37,11 @@
     "profileScreenTitle": "Профиль",
     "@profileScreenTitle": {},
     "profileScreenSubtitle": "Редактирование данных профиля",
-    "@profileScreenSubtitle": {}
+    "@profileScreenSubtitle": {},
+    "profileEditButton": "Редактировать",
+    "@profileEditButton": {},
+    "emailValiddationLongerError": "Слишком длинный email",
+    "@emailValiddationLongerError": {},
+    "exitProfileButtonTitle": "Выйти",
+    "@exitProfileButtonTitle": {}
 }

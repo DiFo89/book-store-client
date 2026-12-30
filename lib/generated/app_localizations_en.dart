@@ -65,4 +65,13 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get profileScreenSubtitle => 'Editing profile data';
+
+  @override
+  String get profileEditButton => 'Edit';
+
+  @override
+  String get emailValiddationLongerError => 'Email is too long';
+
+  @override
+  String get exitProfileButtonTitle => 'Log out';
 }

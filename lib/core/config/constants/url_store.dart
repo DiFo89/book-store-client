@@ -5,7 +5,7 @@ class UrlStore {
   static String registration = '/api/auth/registration';
   static String logout = '/api/auth/logout';
 
-  static String user = '/api/users';
+  static String user = '/api/users/';
   static String userAvatar = '/api/users/avatar';
   static String reviews = 'api/reviews';
   static String review(int reviewId) => '$reviews/$reviewId';

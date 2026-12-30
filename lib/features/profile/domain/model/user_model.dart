@@ -3,15 +3,15 @@ class UserModel {
 
   final String firstName;
 
-  final String lastName;
+  final String? lastName;
 
-  final String secondName;
+  final String? secondName;
 
   final String email;
 
   final String login;
 
-  final String avatarUrl;
+  final String? avatarUrl;
 
   new({
     required this.id,

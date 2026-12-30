@@ -61,6 +61,7 @@ mixin _$CustomColorTheme {
       throw _CustomColorThemePrivateConstructorUsedError;
   Color get screenBackButtonHover =>
       throw _CustomColorThemePrivateConstructorUsedError;
+  Color get primary => throw _CustomColorThemePrivateConstructorUsedError;
 
   CustomColorTheme copyWith({
     Color? scaffoldBackground,
@@ -88,6 +89,7 @@ mixin _$CustomColorTheme {
     Color? screenBackButtonBackground,
     Color? screenBackButtonIcon,
     Color? screenBackButtonHover,
+    Color? primary,
   }) => throw _CustomColorThemePrivateConstructorUsedError;
 
   CustomColorTheme copyWithDecoration(CustomColorThemeDecoration? decoration) =>
@@ -120,6 +122,7 @@ class _CustomColorTheme implements CustomColorTheme {
   final Color screenBackButtonBackground;
   final Color screenBackButtonIcon;
   final Color screenBackButtonHover;
+  final Color primary;
 
   const _CustomColorTheme({
     required this.scaffoldBackground,
@@ -147,6 +150,7 @@ class _CustomColorTheme implements CustomColorTheme {
     required this.screenBackButtonBackground,
     required this.screenBackButtonIcon,
     required this.screenBackButtonHover,
+    required this.primary,
   });
 
   _CustomColorTheme copyWith({
@@ -175,6 +179,7 @@ class _CustomColorTheme implements CustomColorTheme {
     Color? screenBackButtonBackground,
     Color? screenBackButtonIcon,
     Color? screenBackButtonHover,
+    Color? primary,
   }) => _CustomColorTheme(
     scaffoldBackground: scaffoldBackground ?? this.scaffoldBackground,
     dialogBackground: dialogBackground ?? this.dialogBackground,
@@ -210,6 +215,7 @@ class _CustomColorTheme implements CustomColorTheme {
         screenBackButtonBackground ?? this.screenBackButtonBackground,
     screenBackButtonIcon: screenBackButtonIcon ?? this.screenBackButtonIcon,
     screenBackButtonHover: screenBackButtonHover ?? this.screenBackButtonHover,
+    primary: primary ?? this.primary,
   );
 
   _CustomColorTheme copyWithDecoration(
@@ -264,6 +270,7 @@ class _CustomColorTheme implements CustomColorTheme {
               decoration.screenBackButtonIcon ?? screenBackButtonIcon,
           screenBackButtonHover:
               decoration.screenBackButtonHover ?? screenBackButtonHover,
+          primary: decoration.primary ?? primary,
         )
       : this;
 
@@ -373,6 +380,7 @@ class _CustomColorTheme implements CustomColorTheme {
         b.screenBackButtonHover,
         t,
       )!,
+      primary: Color.lerp(a.primary, b.primary, t)!,
     );
   }
 }
@@ -413,6 +421,7 @@ class CustomColorThemeDecoration {
   final Color? screenBackButtonBackground;
   final Color? screenBackButtonIcon;
   final Color? screenBackButtonHover;
+  final Color? primary;
 
   const CustomColorThemeDecoration({
     this.scaffoldBackground,
@@ -440,6 +449,7 @@ class CustomColorThemeDecoration {
     this.screenBackButtonBackground,
     this.screenBackButtonIcon,
     this.screenBackButtonHover,
+    this.primary,
   });
 }
 

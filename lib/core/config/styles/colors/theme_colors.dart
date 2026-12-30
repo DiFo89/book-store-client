@@ -31,6 +31,7 @@ class CustomColorTheme with _$CustomColorTheme {
     @ThemeProperty() required Color screenBackButtonBackground,
     @ThemeProperty() required Color screenBackButtonIcon,
     @ThemeProperty() required Color screenBackButtonHover,
+    @ThemeProperty() required Color primary,
   }) = _CustomColorTheme;
 
   static CustomColorThemeExtension get defaults => CustomColorThemeExtension(
@@ -45,7 +46,7 @@ class CustomColorTheme with _$CustomColorTheme {
       textFieldUnfocus: const Color.fromARGB(255, 212, 212, 212),
       primaryButtonBackground: Colors.blue,
       primaryButtonOverlay: Colors.white,
-      inactivePrimaryButtonBackground: Colors.grey,
+      inactivePrimaryButtonBackground: const Color.fromARGB(255, 207, 207, 207),
       checkBoxActiveBackground: Colors.blue,
       checkBoxInactiveBackground: Colors.white,
       checkBoxActiveCheck: Colors.white,
@@ -60,6 +61,7 @@ class CustomColorTheme with _$CustomColorTheme {
       screenBackButtonBackground: Colors.white,
       screenBackButtonHover: Colors.grey,
       screenBackButtonIcon: const Color.fromARGB(255, 69, 69, 69),
+      primary: Colors.blue,
     ),
   );
 }

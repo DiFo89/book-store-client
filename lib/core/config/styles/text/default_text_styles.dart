@@ -11,13 +11,13 @@ class DefaultTextStyles {
   final Color _linkColor = Colors.blue;
   TextStyle get screenTitle => GoogleFonts.getFont(
     _fontFamily,
-    fontSize: 24,
-    fontWeight: FontWeight.w500,
+    fontSize: 20,
+    fontWeight: FontWeight.w800,
     color: _mainColor,
   );
   TextStyle get screenSubtitle => GoogleFonts.getFont(
     _fontFamily,
-    fontSize: 17,
+    fontSize: 16,
     fontWeight: FontWeight.w500,
     color: _thirdColor,
   );

@@ -208,6 +208,24 @@ abstract class AppLocalizations {
   /// In ru, this message translates to:
   /// **'Редактирование данных профиля'**
   String get profileScreenSubtitle;
+
+  /// No description provided for @profileEditButton.
+  ///
+  /// In ru, this message translates to:
+  /// **'Редактировать'**
+  String get profileEditButton;
+
+  /// No description provided for @emailValiddationLongerError.
+  ///
+  /// In ru, this message translates to:
+  /// **'Слишком длинный email'**
+  String get emailValiddationLongerError;
+
+  /// No description provided for @exitProfileButtonTitle.
+  ///
+  /// In ru, this message translates to:
+  /// **'Выйти'**
+  String get exitProfileButtonTitle;
 }
 
 class _AppLocalizationsDelegate

@@ -10,11 +10,11 @@ RestUserModel _$RestUserModelFromJson(Map<String, dynamic> json) =>
     RestUserModel(
       id: (json['id'] as num).toInt(),
       firstName: json['firstName'] as String,
-      lastName: json['lastName'] as String,
-      secondName: json['secondName'] as String,
+      lastName: json['lastName'] as String?,
+      secondName: json['secondName'] as String?,
       email: json['email'] as String,
       login: json['login'] as String,
-      avatarUrl: json['avatarUrl'] as String,
+      avatarUrl: json['avatarUrl'] as String?,
     );
 
 Map<String, dynamic> _$RestUserModelToJson(RestUserModel instance) =>

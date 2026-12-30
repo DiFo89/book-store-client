@@ -22,7 +22,7 @@ class RestUserService {
     RestUpdateUserRequest request,
   ) async {
     return await DioUtils.catchErrorsAtRequest(() async {
-      final response = await _dio.post(UrlStore.user, data: request.toJson);
+      final response = await _dio.patch(UrlStore.user, data: request.toJson);
       return Result.success(RestUserModel.fromJson(response.data));
     });
   }
