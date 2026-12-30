@@ -1,3 +1,4 @@
+import 'package:book_store_client/features/profile/domain/model/user_model.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:book_store_client/features/profile/domain/command/update_user_command.dart';
 import 'package:book_store_client/features/profile/domain/use_case/profile_use_case.dart';
@@ -33,7 +34,10 @@ class ProfileBloc extends Bloc<ProfileEvent, ProfileState> {
     ProfileEventUpdate event,
     Emitter<ProfileState> emit,
   ) async {
-    emit(ProfileStateLoading());
+    final UserModel? prevState = state is ProfileStateData
+        ? (state as ProfileStateData).profile
+        : null;
+    emit(ProfileStateLoading(profile: prevState));
     final response = await _useCase.updateProfile(
       UpdateUserCommand(
         firstName: event.firstName,
@@ -56,7 +60,10 @@ class ProfileBloc extends Bloc<ProfileEvent, ProfileState> {
     ProfileEventUpdateAvatar event,
     Emitter<ProfileState> emit,
   ) async {
-    emit(ProfileStateLoading());
+    final UserModel? prevState = state is ProfileStateData
+        ? (state as ProfileStateData).profile
+        : null;
+    emit(ProfileStateLoading(profile: prevState));
     final response = await _useCase.updateProfilePhoto(event.avatar);
     response.when(
       success: (data) {
