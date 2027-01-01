@@ -18,7 +18,7 @@ class RestBookMapper {
       authors: _authorMapper.fromAuthorResponseList(model.authors),
       genres: _genreMapper.fromGenreResponseList(model.genres),
       publisher: _publisherMapper.fromPublisherResponse(model.publisher),
-      previewUrl: model.previewUrl,
+      previewUrl: model.bookPreviewUrl,
     );
   }
 

@@ -16,10 +16,12 @@ RestBookModel _$RestBookModelFromJson(Map<String, dynamic> json) =>
       genres: (json['genres'] as List<dynamic>)
           .map((e) => RestGenreModel.fromJson(e as Map<String, dynamic>))
           .toList(),
-      publisher: RestPublisherModel.fromJson(
-        json['publisher'] as Map<String, dynamic>,
-      ),
-      previewUrl: json['previewUrl'] as String,
+      publisher: json['publisher'] == null
+          ? null
+          : RestPublisherModel.fromJson(
+              json['publisher'] as Map<String, dynamic>,
+            ),
+      bookPreviewUrl: json['bookPreviewUrl'] as String,
     );
 
 Map<String, dynamic> _$RestBookModelToJson(RestBookModel instance) =>
@@ -29,5 +31,5 @@ Map<String, dynamic> _$RestBookModelToJson(RestBookModel instance) =>
       'authors': instance.authors,
       'genres': instance.genres,
       'publisher': instance.publisher,
-      'previewUrl': instance.previewUrl,
+      'bookPreviewUrl': instance.bookPreviewUrl,
     };

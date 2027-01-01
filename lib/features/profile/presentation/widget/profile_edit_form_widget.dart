@@ -1,5 +1,3 @@
-import 'dart:io';
-
 import 'package:book_store_client/core/services/file_picker/domain/file_picker_repository.dart';
 import 'package:book_store_client/core/services/file_picker/domain/upload_file_model.dart';
 import 'package:book_store_client/core/widget/default_loader_widget.dart';

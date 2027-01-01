@@ -21,6 +21,15 @@ class CustomTextTheme with _$CustomTextTheme {
     @ThemeProperty() required TextStyle authorizationError,
     @ThemeProperty() required TextStyle loginRemember,
     @ThemeProperty() required TextStyle screenSubtitle,
+    @ThemeProperty() required TextStyle orderCardTitle,
+    @ThemeProperty() required TextStyle orderCardSubtitle,
+    @ThemeProperty() required TextStyle orderCardStatus,
+    @ThemeProperty() required TextStyle orderCardSumPrice,
+    @ThemeProperty() required TextStyle orderCardItemTitle,
+    @ThemeProperty() required TextStyle orderCardItemSubtitle,
+    @ThemeProperty() required TextStyle orderCardItemPriceTitle,
+    @ThemeProperty() required TextStyle orderCardItemPricevalue,
+    @ThemeProperty() required TextStyle orderCardItemCount,
   }) = _CustomTextTheme;
 
   static CustomTextThemeExtension get defaults {
@@ -41,6 +50,15 @@ class CustomTextTheme with _$CustomTextTheme {
         authorizationError: textStyles.authorizationError,
         loginRemember: textStyles.loginRemember,
         screenSubtitle: textStyles.screenSubtitle,
+        orderCardTitle: textStyles.orderCardTitle,
+        orderCardSubtitle: textStyles.orderCardSubtitle,
+        orderCardStatus: textStyles.orderCardStatus,
+        orderCardSumPrice: textStyles.orderCardSumPrice,
+        orderCardItemTitle: textStyles.orderCardItemTitle,
+        orderCardItemSubtitle: textStyles.orderCardItemSubtitle,
+        orderCardItemPriceTitle: textStyles.orderCardItemPriceTitle,
+        orderCardItemPricevalue: textStyles.orderCardItemPricevalue,
+        orderCardItemCount: textStyles.orderCardItemCount,
       ),
     );
   }

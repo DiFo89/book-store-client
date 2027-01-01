@@ -226,6 +226,78 @@ abstract class AppLocalizations {
   /// In ru, this message translates to:
   /// **'Выйти'**
   String get exitProfileButtonTitle;
+
+  /// No description provided for @ordersScreenTitle.
+  ///
+  /// In ru, this message translates to:
+  /// **'Заказы'**
+  String get ordersScreenTitle;
+
+  /// No description provided for @ordersScreenSubtitle.
+  ///
+  /// In ru, this message translates to:
+  /// **'Просмотр заказов пользователя'**
+  String get ordersScreenSubtitle;
+
+  /// No description provided for @orderCardTitle.
+  ///
+  /// In ru, this message translates to:
+  /// **'Заказ'**
+  String get orderCardTitle;
+
+  /// No description provided for @orderCardDatePrefix.
+  ///
+  /// In ru, this message translates to:
+  /// **'от'**
+  String get orderCardDatePrefix;
+
+  /// No description provided for @orderStatusNew.
+  ///
+  /// In ru, this message translates to:
+  /// **'Новый'**
+  String get orderStatusNew;
+
+  /// No description provided for @orderStatusPaid.
+  ///
+  /// In ru, this message translates to:
+  /// **'Уплачен'**
+  String get orderStatusPaid;
+
+  /// No description provided for @orderStatusShipped.
+  ///
+  /// In ru, this message translates to:
+  /// **'Отправлен'**
+  String get orderStatusShipped;
+
+  /// No description provided for @orderStatusDelievered.
+  ///
+  /// In ru, this message translates to:
+  /// **'Доставлен'**
+  String get orderStatusDelievered;
+
+  /// No description provided for @orderStatusCanceled.
+  ///
+  /// In ru, this message translates to:
+  /// **'Отменен'**
+  String get orderStatusCanceled;
+
+  /// No description provided for @orderSumTitle.
+  ///
+  /// In ru, this message translates to:
+  /// **'Сумма'**
+  String get orderSumTitle;
+
+  /// No description provided for @orderItemPrice.
+  ///
+  /// In ru, this message translates to:
+  /// **'Цена'**
+  String get orderItemPrice;
+
+  /// No description provided for @orderItemPeaces.
+  ///
+  /// In ru, this message translates to:
+  /// **'шт.'**
+  String get orderItemPeaces;
 }
 
 class _AppLocalizationsDelegate

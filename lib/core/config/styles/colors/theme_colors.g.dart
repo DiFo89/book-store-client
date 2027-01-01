@@ -62,6 +62,18 @@ mixin _$CustomColorTheme {
   Color get screenBackButtonHover =>
       throw _CustomColorThemePrivateConstructorUsedError;
   Color get primary => throw _CustomColorThemePrivateConstructorUsedError;
+  Color get orderStatusNew =>
+      throw _CustomColorThemePrivateConstructorUsedError;
+  Color get orderStatusPaid =>
+      throw _CustomColorThemePrivateConstructorUsedError;
+  Color get orderStatusShipped =>
+      throw _CustomColorThemePrivateConstructorUsedError;
+  Color get orderStatusDelievered =>
+      throw _CustomColorThemePrivateConstructorUsedError;
+  Color get orderStatusCanceled =>
+      throw _CustomColorThemePrivateConstructorUsedError;
+  Color get separator => throw _CustomColorThemePrivateConstructorUsedError;
+  Color get orderArrow => throw _CustomColorThemePrivateConstructorUsedError;
 
   CustomColorTheme copyWith({
     Color? scaffoldBackground,
@@ -90,6 +102,13 @@ mixin _$CustomColorTheme {
     Color? screenBackButtonIcon,
     Color? screenBackButtonHover,
     Color? primary,
+    Color? orderStatusNew,
+    Color? orderStatusPaid,
+    Color? orderStatusShipped,
+    Color? orderStatusDelievered,
+    Color? orderStatusCanceled,
+    Color? separator,
+    Color? orderArrow,
   }) => throw _CustomColorThemePrivateConstructorUsedError;
 
   CustomColorTheme copyWithDecoration(CustomColorThemeDecoration? decoration) =>
@@ -123,6 +142,13 @@ class _CustomColorTheme implements CustomColorTheme {
   final Color screenBackButtonIcon;
   final Color screenBackButtonHover;
   final Color primary;
+  final Color orderStatusNew;
+  final Color orderStatusPaid;
+  final Color orderStatusShipped;
+  final Color orderStatusDelievered;
+  final Color orderStatusCanceled;
+  final Color separator;
+  final Color orderArrow;
 
   const _CustomColorTheme({
     required this.scaffoldBackground,
@@ -151,6 +177,13 @@ class _CustomColorTheme implements CustomColorTheme {
     required this.screenBackButtonIcon,
     required this.screenBackButtonHover,
     required this.primary,
+    required this.orderStatusNew,
+    required this.orderStatusPaid,
+    required this.orderStatusShipped,
+    required this.orderStatusDelievered,
+    required this.orderStatusCanceled,
+    required this.separator,
+    required this.orderArrow,
   });
 
   _CustomColorTheme copyWith({
@@ -180,6 +213,13 @@ class _CustomColorTheme implements CustomColorTheme {
     Color? screenBackButtonIcon,
     Color? screenBackButtonHover,
     Color? primary,
+    Color? orderStatusNew,
+    Color? orderStatusPaid,
+    Color? orderStatusShipped,
+    Color? orderStatusDelievered,
+    Color? orderStatusCanceled,
+    Color? separator,
+    Color? orderArrow,
   }) => _CustomColorTheme(
     scaffoldBackground: scaffoldBackground ?? this.scaffoldBackground,
     dialogBackground: dialogBackground ?? this.dialogBackground,
@@ -216,6 +256,13 @@ class _CustomColorTheme implements CustomColorTheme {
     screenBackButtonIcon: screenBackButtonIcon ?? this.screenBackButtonIcon,
     screenBackButtonHover: screenBackButtonHover ?? this.screenBackButtonHover,
     primary: primary ?? this.primary,
+    orderStatusNew: orderStatusNew ?? this.orderStatusNew,
+    orderStatusPaid: orderStatusPaid ?? this.orderStatusPaid,
+    orderStatusShipped: orderStatusShipped ?? this.orderStatusShipped,
+    orderStatusDelievered: orderStatusDelievered ?? this.orderStatusDelievered,
+    orderStatusCanceled: orderStatusCanceled ?? this.orderStatusCanceled,
+    separator: separator ?? this.separator,
+    orderArrow: orderArrow ?? this.orderArrow,
   );
 
   _CustomColorTheme copyWithDecoration(
@@ -271,6 +318,16 @@ class _CustomColorTheme implements CustomColorTheme {
           screenBackButtonHover:
               decoration.screenBackButtonHover ?? screenBackButtonHover,
           primary: decoration.primary ?? primary,
+          orderStatusNew: decoration.orderStatusNew ?? orderStatusNew,
+          orderStatusPaid: decoration.orderStatusPaid ?? orderStatusPaid,
+          orderStatusShipped:
+              decoration.orderStatusShipped ?? orderStatusShipped,
+          orderStatusDelievered:
+              decoration.orderStatusDelievered ?? orderStatusDelievered,
+          orderStatusCanceled:
+              decoration.orderStatusCanceled ?? orderStatusCanceled,
+          separator: decoration.separator ?? separator,
+          orderArrow: decoration.orderArrow ?? orderArrow,
         )
       : this;
 
@@ -381,6 +438,25 @@ class _CustomColorTheme implements CustomColorTheme {
         t,
       )!,
       primary: Color.lerp(a.primary, b.primary, t)!,
+      orderStatusNew: Color.lerp(a.orderStatusNew, b.orderStatusNew, t)!,
+      orderStatusPaid: Color.lerp(a.orderStatusPaid, b.orderStatusPaid, t)!,
+      orderStatusShipped: Color.lerp(
+        a.orderStatusShipped,
+        b.orderStatusShipped,
+        t,
+      )!,
+      orderStatusDelievered: Color.lerp(
+        a.orderStatusDelievered,
+        b.orderStatusDelievered,
+        t,
+      )!,
+      orderStatusCanceled: Color.lerp(
+        a.orderStatusCanceled,
+        b.orderStatusCanceled,
+        t,
+      )!,
+      separator: Color.lerp(a.separator, b.separator, t)!,
+      orderArrow: Color.lerp(a.orderArrow, b.orderArrow, t)!,
     );
   }
 }
@@ -422,6 +498,13 @@ class CustomColorThemeDecoration {
   final Color? screenBackButtonIcon;
   final Color? screenBackButtonHover;
   final Color? primary;
+  final Color? orderStatusNew;
+  final Color? orderStatusPaid;
+  final Color? orderStatusShipped;
+  final Color? orderStatusDelievered;
+  final Color? orderStatusCanceled;
+  final Color? separator;
+  final Color? orderArrow;
 
   const CustomColorThemeDecoration({
     this.scaffoldBackground,
@@ -450,6 +533,13 @@ class CustomColorThemeDecoration {
     this.screenBackButtonIcon,
     this.screenBackButtonHover,
     this.primary,
+    this.orderStatusNew,
+    this.orderStatusPaid,
+    this.orderStatusShipped,
+    this.orderStatusDelievered,
+    this.orderStatusCanceled,
+    this.separator,
+    this.orderArrow,
   });
 }
 

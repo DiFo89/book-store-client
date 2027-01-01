@@ -75,4 +75,40 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get exitProfileButtonTitle => 'Выйти';
+
+  @override
+  String get ordersScreenTitle => 'Заказы';
+
+  @override
+  String get ordersScreenSubtitle => 'Просмотр заказов пользователя';
+
+  @override
+  String get orderCardTitle => 'Заказ';
+
+  @override
+  String get orderCardDatePrefix => 'от';
+
+  @override
+  String get orderStatusNew => 'Новый';
+
+  @override
+  String get orderStatusPaid => 'Уплачен';
+
+  @override
+  String get orderStatusShipped => 'Отправлен';
+
+  @override
+  String get orderStatusDelievered => 'Доставлен';
+
+  @override
+  String get orderStatusCanceled => 'Отменен';
+
+  @override
+  String get orderSumTitle => 'Сумма';
+
+  @override
+  String get orderItemPrice => 'Цена';
+
+  @override
+  String get orderItemPeaces => 'шт.';
 }

@@ -11,8 +11,8 @@ RestOrderItemModel _$RestOrderItemModelFromJson(Map<String, dynamic> json) =>
       id: (json['id'] as num).toInt(),
       book: RestBookModel.fromJson(json['book'] as Map<String, dynamic>),
       bookTitle: json['bookTitle'] as String,
-      price: (json['price'] as num).toDouble(),
       quantity: (json['quantity'] as num).toInt(),
+      unitPrice: (json['unitPrice'] as num).toDouble(),
     );
 
 Map<String, dynamic> _$RestOrderItemModelToJson(RestOrderItemModel instance) =>
@@ -20,6 +20,6 @@ Map<String, dynamic> _$RestOrderItemModelToJson(RestOrderItemModel instance) =>
       'id': instance.id,
       'book': instance.book,
       'bookTitle': instance.bookTitle,
-      'price': instance.price,
+      'unitPrice': instance.unitPrice,
       'quantity': instance.quantity,
     };

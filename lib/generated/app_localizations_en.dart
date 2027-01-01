@@ -74,4 +74,40 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get exitProfileButtonTitle => 'Log out';
+
+  @override
+  String get ordersScreenTitle => 'Orders';
+
+  @override
+  String get ordersScreenSubtitle => 'Viewing user orders';
+
+  @override
+  String get orderCardTitle => 'Order';
+
+  @override
+  String get orderCardDatePrefix => 'since';
+
+  @override
+  String get orderStatusNew => 'New';
+
+  @override
+  String get orderStatusPaid => 'Paid';
+
+  @override
+  String get orderStatusShipped => 'Shipped';
+
+  @override
+  String get orderStatusDelievered => 'Delievered';
+
+  @override
+  String get orderStatusCanceled => 'Canceled';
+
+  @override
+  String get orderSumTitle => 'Sum';
+
+  @override
+  String get orderItemPrice => 'Price';
+
+  @override
+  String get orderItemPeaces => 'pcs.';
 }

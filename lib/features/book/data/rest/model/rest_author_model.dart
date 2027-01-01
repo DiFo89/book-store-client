@@ -6,8 +6,8 @@ part 'rest_author_model.g.dart';
 class RestAuthorModel {
   final int id;
   final String firstName;
-  final String lastName;
-  final String secondName;
+  final String? lastName;
+  final String? secondName;
 
   new({
     required this.id,

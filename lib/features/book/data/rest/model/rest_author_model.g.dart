@@ -10,8 +10,8 @@ RestAuthorModel _$RestAuthorModelFromJson(Map<String, dynamic> json) =>
     RestAuthorModel(
       id: (json['id'] as num).toInt(),
       firstName: json['firstName'] as String,
-      lastName: json['lastName'] as String,
-      secondName: json['secondName'] as String,
+      lastName: json['lastName'] as String?,
+      secondName: json['secondName'] as String?,
     );
 
 Map<String, dynamic> _$RestAuthorModelToJson(RestAuthorModel instance) =>

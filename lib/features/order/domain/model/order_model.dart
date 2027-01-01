@@ -8,7 +8,7 @@ class OrderModel {
   final double totalAmount;
   final List<OrderItemModel> items;
   final DateTime createdAt;
-  final DateTime updatedAt;
+  final DateTime? updatedAt;
 
   new({
     required this.id,

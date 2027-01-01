@@ -8,15 +8,15 @@ class RestOrderItemModel {
   final int id;
   final RestBookModel book;
   final String bookTitle;
-  final double price;
+  final double unitPrice;
   final int quantity;
 
   new({
     required this.id,
     required this.book,
     required this.bookTitle,
-    required this.price,
     required this.quantity,
+    required this.unitPrice,
   });
 
   factory RestOrderItemModel.fromJson(Map<String, dynamic> json) =>

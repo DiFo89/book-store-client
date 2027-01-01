@@ -16,7 +16,9 @@ class RestOrderMapper {
       totalAmount: model.totalAmount,
       items: _itemMapper.fromResponseList(model.items),
       createdAt: DateTime.parse(model.createdAt),
-      updatedAt: DateTime.parse(model.updatedAt),
+      updatedAt: model.updatedAt == null
+          ? null
+          : DateTime.parse(model.updatedAt!),
     );
   }
 

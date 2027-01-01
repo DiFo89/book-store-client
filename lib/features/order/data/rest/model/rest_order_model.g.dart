@@ -16,7 +16,7 @@ RestOrderModel _$RestOrderModelFromJson(Map<String, dynamic> json) =>
           .map((e) => RestOrderItemModel.fromJson(e as Map<String, dynamic>))
           .toList(),
       createdAt: json['createdAt'] as String,
-      updatedAt: json['updatedAt'] as String,
+      updatedAt: json['updatedAt'] as String?,
     );
 
 Map<String, dynamic> _$RestOrderModelToJson(RestOrderModel instance) =>

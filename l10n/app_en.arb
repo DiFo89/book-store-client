@@ -43,7 +43,31 @@
     "emailValiddationLongerError": "Email is too long",
     "@emailValiddationLongerError": {},
     "exitProfileButtonTitle": "Log out",
-    "@exitProfileButtonTitle": {}
+    "@exitProfileButtonTitle": {},
+    "ordersScreenTitle": "Orders",
+    "@ordersScreenTitle": {},
+    "ordersScreenSubtitle": "Viewing user orders",
+    "@ordersScreenSubtitle": {},
+    "orderCardTitle": "Order",
+    "@orderCardTitle": {},
+    "orderCardDatePrefix": "since",
+    "@orderCardDatePrefix": {},
+    "orderStatusNew": "New",
+    "@orderStatusNew": {},
+    "orderStatusPaid": "Paid",
+    "@orderStatusPaid": {},
+    "orderStatusShipped": "Shipped",
+    "@orderStatusShipped": {},
+    "orderStatusDelievered": "Delievered",
+    "@orderStatusDelievered": {},
+    "orderStatusCanceled": "Canceled",
+    "@orderStatusCanceled": {},
+    "orderSumTitle": "Sum",
+    "@orderSumTitle": {},
+    "orderItemPrice": "Price",
+    "@orderItemPrice": {},
+    "orderItemPeaces": "pcs.",
+    "@orderItemPeaces": {}
     
     
 }

@@ -32,6 +32,13 @@ class CustomColorTheme with _$CustomColorTheme {
     @ThemeProperty() required Color screenBackButtonIcon,
     @ThemeProperty() required Color screenBackButtonHover,
     @ThemeProperty() required Color primary,
+    @ThemeProperty() required Color orderStatusNew,
+    @ThemeProperty() required Color orderStatusPaid,
+    @ThemeProperty() required Color orderStatusShipped,
+    @ThemeProperty() required Color orderStatusDelievered,
+    @ThemeProperty() required Color orderStatusCanceled,
+    @ThemeProperty() required Color separator,
+    @ThemeProperty() required Color orderArrow,
   }) = _CustomColorTheme;
 
   static CustomColorThemeExtension get defaults => CustomColorThemeExtension(
@@ -62,6 +69,13 @@ class CustomColorTheme with _$CustomColorTheme {
       screenBackButtonHover: Colors.grey,
       screenBackButtonIcon: const Color.fromARGB(255, 69, 69, 69),
       primary: Colors.blue,
+      orderStatusNew: Colors.blueAccent,
+      orderStatusPaid: Colors.green,
+      orderStatusShipped: Colors.purple,
+      orderStatusDelievered: Colors.yellow,
+      orderStatusCanceled: Colors.red,
+      separator: Colors.grey,
+      orderArrow: const Color.fromARGB(255, 204, 204, 204),
     ),
   );
 }

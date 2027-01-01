@@ -39,6 +39,24 @@ mixin _$CustomTextTheme {
       throw _CustomTextThemePrivateConstructorUsedError;
   TextStyle get screenSubtitle =>
       throw _CustomTextThemePrivateConstructorUsedError;
+  TextStyle get orderCardTitle =>
+      throw _CustomTextThemePrivateConstructorUsedError;
+  TextStyle get orderCardSubtitle =>
+      throw _CustomTextThemePrivateConstructorUsedError;
+  TextStyle get orderCardStatus =>
+      throw _CustomTextThemePrivateConstructorUsedError;
+  TextStyle get orderCardSumPrice =>
+      throw _CustomTextThemePrivateConstructorUsedError;
+  TextStyle get orderCardItemTitle =>
+      throw _CustomTextThemePrivateConstructorUsedError;
+  TextStyle get orderCardItemSubtitle =>
+      throw _CustomTextThemePrivateConstructorUsedError;
+  TextStyle get orderCardItemPriceTitle =>
+      throw _CustomTextThemePrivateConstructorUsedError;
+  TextStyle get orderCardItemPricevalue =>
+      throw _CustomTextThemePrivateConstructorUsedError;
+  TextStyle get orderCardItemCount =>
+      throw _CustomTextThemePrivateConstructorUsedError;
 
   CustomTextTheme copyWith({
     TextStyle? defaultError,
@@ -55,6 +73,15 @@ mixin _$CustomTextTheme {
     TextStyle? authorizationError,
     TextStyle? loginRemember,
     TextStyle? screenSubtitle,
+    TextStyle? orderCardTitle,
+    TextStyle? orderCardSubtitle,
+    TextStyle? orderCardStatus,
+    TextStyle? orderCardSumPrice,
+    TextStyle? orderCardItemTitle,
+    TextStyle? orderCardItemSubtitle,
+    TextStyle? orderCardItemPriceTitle,
+    TextStyle? orderCardItemPricevalue,
+    TextStyle? orderCardItemCount,
   }) => throw _CustomTextThemePrivateConstructorUsedError;
 
   CustomTextTheme copyWithDecoration(CustomTextThemeDecoration? decoration) =>
@@ -76,6 +103,15 @@ class _CustomTextTheme implements CustomTextTheme {
   final TextStyle authorizationError;
   final TextStyle loginRemember;
   final TextStyle screenSubtitle;
+  final TextStyle orderCardTitle;
+  final TextStyle orderCardSubtitle;
+  final TextStyle orderCardStatus;
+  final TextStyle orderCardSumPrice;
+  final TextStyle orderCardItemTitle;
+  final TextStyle orderCardItemSubtitle;
+  final TextStyle orderCardItemPriceTitle;
+  final TextStyle orderCardItemPricevalue;
+  final TextStyle orderCardItemCount;
 
   const _CustomTextTheme({
     required this.defaultError,
@@ -92,6 +128,15 @@ class _CustomTextTheme implements CustomTextTheme {
     required this.authorizationError,
     required this.loginRemember,
     required this.screenSubtitle,
+    required this.orderCardTitle,
+    required this.orderCardSubtitle,
+    required this.orderCardStatus,
+    required this.orderCardSumPrice,
+    required this.orderCardItemTitle,
+    required this.orderCardItemSubtitle,
+    required this.orderCardItemPriceTitle,
+    required this.orderCardItemPricevalue,
+    required this.orderCardItemCount,
   });
 
   _CustomTextTheme copyWith({
@@ -109,6 +154,15 @@ class _CustomTextTheme implements CustomTextTheme {
     TextStyle? authorizationError,
     TextStyle? loginRemember,
     TextStyle? screenSubtitle,
+    TextStyle? orderCardTitle,
+    TextStyle? orderCardSubtitle,
+    TextStyle? orderCardStatus,
+    TextStyle? orderCardSumPrice,
+    TextStyle? orderCardItemTitle,
+    TextStyle? orderCardItemSubtitle,
+    TextStyle? orderCardItemPriceTitle,
+    TextStyle? orderCardItemPricevalue,
+    TextStyle? orderCardItemCount,
   }) => _CustomTextTheme(
     defaultError: defaultError ?? this.defaultError,
     screenTitle: screenTitle ?? this.screenTitle,
@@ -124,6 +178,17 @@ class _CustomTextTheme implements CustomTextTheme {
     authorizationError: authorizationError ?? this.authorizationError,
     loginRemember: loginRemember ?? this.loginRemember,
     screenSubtitle: screenSubtitle ?? this.screenSubtitle,
+    orderCardTitle: orderCardTitle ?? this.orderCardTitle,
+    orderCardSubtitle: orderCardSubtitle ?? this.orderCardSubtitle,
+    orderCardStatus: orderCardStatus ?? this.orderCardStatus,
+    orderCardSumPrice: orderCardSumPrice ?? this.orderCardSumPrice,
+    orderCardItemTitle: orderCardItemTitle ?? this.orderCardItemTitle,
+    orderCardItemSubtitle: orderCardItemSubtitle ?? this.orderCardItemSubtitle,
+    orderCardItemPriceTitle:
+        orderCardItemPriceTitle ?? this.orderCardItemPriceTitle,
+    orderCardItemPricevalue:
+        orderCardItemPricevalue ?? this.orderCardItemPricevalue,
+    orderCardItemCount: orderCardItemCount ?? this.orderCardItemCount,
   );
 
   _CustomTextTheme copyWithDecoration(CustomTextThemeDecoration? decoration) =>
@@ -149,6 +214,20 @@ class _CustomTextTheme implements CustomTextTheme {
               decoration.authorizationError ?? authorizationError,
           loginRemember: decoration.loginRemember ?? loginRemember,
           screenSubtitle: decoration.screenSubtitle ?? screenSubtitle,
+          orderCardTitle: decoration.orderCardTitle ?? orderCardTitle,
+          orderCardSubtitle: decoration.orderCardSubtitle ?? orderCardSubtitle,
+          orderCardStatus: decoration.orderCardStatus ?? orderCardStatus,
+          orderCardSumPrice: decoration.orderCardSumPrice ?? orderCardSumPrice,
+          orderCardItemTitle:
+              decoration.orderCardItemTitle ?? orderCardItemTitle,
+          orderCardItemSubtitle:
+              decoration.orderCardItemSubtitle ?? orderCardItemSubtitle,
+          orderCardItemPriceTitle:
+              decoration.orderCardItemPriceTitle ?? orderCardItemPriceTitle,
+          orderCardItemPricevalue:
+              decoration.orderCardItemPricevalue ?? orderCardItemPricevalue,
+          orderCardItemCount:
+              decoration.orderCardItemCount ?? orderCardItemCount,
         )
       : this;
 
@@ -203,6 +282,43 @@ class _CustomTextTheme implements CustomTextTheme {
       )!,
       loginRemember: TextStyle.lerp(a.loginRemember, b.loginRemember, t)!,
       screenSubtitle: TextStyle.lerp(a.screenSubtitle, b.screenSubtitle, t)!,
+      orderCardTitle: TextStyle.lerp(a.orderCardTitle, b.orderCardTitle, t)!,
+      orderCardSubtitle: TextStyle.lerp(
+        a.orderCardSubtitle,
+        b.orderCardSubtitle,
+        t,
+      )!,
+      orderCardStatus: TextStyle.lerp(a.orderCardStatus, b.orderCardStatus, t)!,
+      orderCardSumPrice: TextStyle.lerp(
+        a.orderCardSumPrice,
+        b.orderCardSumPrice,
+        t,
+      )!,
+      orderCardItemTitle: TextStyle.lerp(
+        a.orderCardItemTitle,
+        b.orderCardItemTitle,
+        t,
+      )!,
+      orderCardItemSubtitle: TextStyle.lerp(
+        a.orderCardItemSubtitle,
+        b.orderCardItemSubtitle,
+        t,
+      )!,
+      orderCardItemPriceTitle: TextStyle.lerp(
+        a.orderCardItemPriceTitle,
+        b.orderCardItemPriceTitle,
+        t,
+      )!,
+      orderCardItemPricevalue: TextStyle.lerp(
+        a.orderCardItemPricevalue,
+        b.orderCardItemPricevalue,
+        t,
+      )!,
+      orderCardItemCount: TextStyle.lerp(
+        a.orderCardItemCount,
+        b.orderCardItemCount,
+        t,
+      )!,
     );
   }
 }
@@ -232,6 +348,15 @@ class CustomTextThemeDecoration {
   final TextStyle? authorizationError;
   final TextStyle? loginRemember;
   final TextStyle? screenSubtitle;
+  final TextStyle? orderCardTitle;
+  final TextStyle? orderCardSubtitle;
+  final TextStyle? orderCardStatus;
+  final TextStyle? orderCardSumPrice;
+  final TextStyle? orderCardItemTitle;
+  final TextStyle? orderCardItemSubtitle;
+  final TextStyle? orderCardItemPriceTitle;
+  final TextStyle? orderCardItemPricevalue;
+  final TextStyle? orderCardItemCount;
 
   const CustomTextThemeDecoration({
     this.defaultError,
@@ -248,6 +373,15 @@ class CustomTextThemeDecoration {
     this.authorizationError,
     this.loginRemember,
     this.screenSubtitle,
+    this.orderCardTitle,
+    this.orderCardSubtitle,
+    this.orderCardStatus,
+    this.orderCardSumPrice,
+    this.orderCardItemTitle,
+    this.orderCardItemSubtitle,
+    this.orderCardItemPriceTitle,
+    this.orderCardItemPricevalue,
+    this.orderCardItemCount,
   });
 }
 

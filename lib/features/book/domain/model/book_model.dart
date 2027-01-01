@@ -7,7 +7,7 @@ class BookModel {
   final String title;
   final List<AuthorModel> authors;
   final List<GenreModel> genres;
-  final PublisherModel publisher;
+  final PublisherModel? publisher;
   final String previewUrl;
 
   new({

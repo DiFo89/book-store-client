@@ -11,7 +11,7 @@ class RestOrderModel {
   final double totalAmount;
   final List<RestOrderItemModel> items;
   final String createdAt;
-  final String updatedAt;
+  final String? updatedAt;
 
   new({
     required this.id,

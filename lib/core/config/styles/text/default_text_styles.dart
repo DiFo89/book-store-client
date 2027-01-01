@@ -94,4 +94,59 @@ class DefaultTextStyles {
     fontWeight: FontWeight.w500,
     color: _thirdColor,
   );
+
+  TextStyle get orderCardTitle => GoogleFonts.getFont(
+    _fontFamily,
+    fontSize: 16,
+    fontWeight: FontWeight.w800,
+    color: _mainColor,
+  );
+  TextStyle get orderCardSubtitle => GoogleFonts.getFont(
+    _fontFamily,
+    fontSize: 14,
+    fontWeight: FontWeight.w500,
+    color: _thirdColor,
+  );
+  TextStyle get orderCardStatus => GoogleFonts.getFont(
+    _fontFamily,
+    fontSize: 13,
+    fontWeight: FontWeight.w600,
+    color: _thirdColor,
+  );
+  TextStyle get orderCardSumPrice => GoogleFonts.getFont(
+    _fontFamily,
+    fontSize: 15,
+    fontWeight: FontWeight.w700,
+    color: _thirdColor,
+  );
+  TextStyle get orderCardItemTitle => GoogleFonts.getFont(
+    _fontFamily,
+    fontSize: 14,
+    fontWeight: FontWeight.w600,
+    color: _mainColor,
+  );
+  TextStyle get orderCardItemSubtitle => GoogleFonts.getFont(
+    _fontFamily,
+    fontSize: 14,
+    fontWeight: FontWeight.w500,
+    color: _thirdColor,
+  );
+  TextStyle get orderCardItemPriceTitle => GoogleFonts.getFont(
+    _fontFamily,
+    fontSize: 14,
+    fontWeight: FontWeight.w500,
+    color: _thirdColor,
+  );
+  TextStyle get orderCardItemPricevalue => GoogleFonts.getFont(
+    _fontFamily,
+    fontSize: 16,
+    fontWeight: FontWeight.w600,
+    color: _mainColor,
+  );
+  TextStyle get orderCardItemCount => GoogleFonts.getFont(
+    _fontFamily,
+    fontSize: 13,
+    fontWeight: FontWeight.w500,
+    color: _thirdColor,
+  );
 }

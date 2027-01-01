@@ -11,7 +11,7 @@ class RestOrderItemMapper {
       id: model.id,
       book: _bookMapper.fromBookResponse(model.book),
       bookTitle: model.bookTitle,
-      price: model.price,
+      price: model.unitPrice,
       quantity: model.quantity,
     );
   }

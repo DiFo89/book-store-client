@@ -12,8 +12,8 @@ class RestBookModel {
   final String title;
   final List<RestAuthorModel> authors;
   final List<RestGenreModel> genres;
-  final RestPublisherModel publisher;
-  final String previewUrl;
+  final RestPublisherModel? publisher;
+  final String bookPreviewUrl;
 
   new({
     required this.id,
@@ -21,7 +21,7 @@ class RestBookModel {
     required this.authors,
     required this.genres,
     required this.publisher,
-    required this.previewUrl,
+    required this.bookPreviewUrl,
   });
 
   factory RestBookModel.fromJson(Map<String, dynamic> json) =>
